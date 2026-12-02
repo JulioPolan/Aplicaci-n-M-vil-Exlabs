@@ -1053,3 +1053,11 @@ C:\Users\usuario 1\Desktop\Movil Ex-Labs\Ex-labs\obj\Debug\net8.0-android\stamp\
 C:\Users\usuario 1\Desktop\Movil Ex-Labs\Ex-labs\obj\Debug\net8.0-android\stamp\_GenerateJavaStubs.stamp
 C:\Users\usuario 1\Desktop\Movil Ex-Labs\Ex-labs\obj\Debug\net8.0-android\stamp\_GeneratePackageManagerJava.stamp
 C:\Users\usuario 1\Desktop\Movil Ex-Labs\Ex-labs\obj\Debug\net8.0-android\stamp\_ResolveLibraryProjectImports.stamp
+C:\Users\UTS2026\Documents\Rene\Aplicaci-n-M-vil-Exlabs\obj\Debug\net8.0-android\Ex-labs.dll
+C:\Users\UTS2026\Documents\Rene\Aplicaci-n-M-vil-Exlabs\obj\Debug\net8.0-android\Ex-labs.pdb
+C:\Users\UTS2026\Documents\Rene\Aplicaci-n-M-vil-Exlabs\obj\Debug\net8.0-android\Ex-labs.csproj.AssemblyReference.cache
+C:\Users\UTS2026\Documents\Rene\Aplicaci-n-M-vil-Exlabs\obj\Debug\net8.0-android\Ex-labs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UTS2026\Documents\Rene\Aplicaci-n-M-vil-Exlabs\obj\Debug\net8.0-android\Ex-labs.AssemblyInfoInputs.cache
+C:\Users\UTS2026\Documents\Rene\Aplicaci-n-M-vil-Exlabs\obj\Debug\net8.0-android\Ex-labs.AssemblyInfo.cs
+C:\Users\UTS2026\Documents\Rene\Aplicaci-n-M-vil-Exlabs\obj\Debug\net8.0-android\Ex-labs.csproj.CoreCompileInputs.cache
+C:\Users\UTS2026\Documents\Rene\Aplicaci-n-M-vil-Exlabs\obj\Debug\net8.0-android\Ex-labs.sourcelink.json

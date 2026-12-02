@@ -1,3 +1,4 @@
+using Microsoft.Maui.Controls;
 using Ex_labs.Views;
 
 namespace Ex_labs
@@ -8,7 +9,11 @@ namespace Ex_labs
     {
       InitializeComponent();
 
-      MainPage = new LoginPage();
-    }
+            //LoginPage();
+            //DoctorsPage();
+            //Appointments_Doctor();
+            //PatientPage():
+            MainPage = new NavigationPage(new PatientPage());
+        }
   }
 }

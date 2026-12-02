@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ex_labs.Views.Appointments_Doctor"
+             Title="Nueva Entrada"
+             BackgroundColor="#FFFFFF"
+             Shell.NavBarIsVisible="False"
+             NavigationPage.HasNavigationBar="False">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <!-- Encabezado degradado azul-cian fijo arriba a pantalla completa -->
+        <Grid Grid.Row="0" Padding="18,14" ColumnDefinitions="*,Auto">
+            <Grid.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                    <GradientStop Color="#0098C9" Offset="0.0" />
+                    <GradientStop Color="#24C6F0" Offset="1.0" />
+                </LinearGradientBrush>
+            </Grid.Background>
+
+            <Label Grid.Column="0"
+                   Text="Nueva Entrada"
+                   TextColor="#FFFFFF"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   VerticalOptions="Center" />
+
+        </Grid>
+
+        <!-- Cuerpo del formulario a pantalla completa -->
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="18,18,18,28" Spacing="16">
+
+                <!-- Paciente + botón (+) -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Paciente"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <Border Grid.Column="0"
+                                Stroke="#8C8C8C"
+                                StrokeThickness="1"
+                                BackgroundColor="#FFFFFF"
+                                Padding="14,0"
+                                HeightRequest="44"
+                                StrokeShape="RoundRectangle 22">
+                            <Picker x:Name="PatientPicker"
+                                    Title="--- Seleccionar ---"
+                                    TitleColor="#6B7280"
+                                    TextColor="#374151"
+                                    FontSize="14"
+                                    ItemDisplayBinding="{Binding Name}"
+                                    BackgroundColor="Transparent"
+                                    VerticalOptions="Center" />
+                        </Border>
+
+                        <Button Grid.Column="1"
+                                Text="+"
+                                Clicked="OnQuickAddPatientClicked"
+                                WidthRequest="38"
+                                HeightRequest="38"
+                                CornerRadius="19"
+                                Padding="0"
+                                BackgroundColor="#0098C9"
+                                TextColor="#FFFFFF"
+                                FontSize="20"
+                                FontAttributes="Bold"
+                                VerticalOptions="Center" />
+                    </Grid>
+                </VerticalStackLayout>
+
+                <!-- Médico + botón (+) -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Médico"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <Border Grid.Column="0"
+                                Stroke="#8C8C8C"
+                                StrokeThickness="1"
+                                BackgroundColor="#FFFFFF"
+                                Padding="14,0"
+                                HeightRequest="44"
+                                StrokeShape="RoundRectangle 22">
+                            <Picker x:Name="DoctorPicker"
+                                    Title="--- Seleccionar ---"
+                                    TitleColor="#6B7280"
+                                    TextColor="#374151"
+                                    FontSize="14"
+                                    ItemDisplayBinding="{Binding Name}"
+                                    BackgroundColor="Transparent"
+                                    VerticalOptions="Center" />
+                        </Border>
+
+                        <Button Grid.Column="1"
+                                Text="+"
+                                Clicked="OnQuickAddDoctorClicked"
+                                WidthRequest="38"
+                                HeightRequest="38"
+                                CornerRadius="19"
+                                Padding="0"
+                                BackgroundColor="#0098C9"
+                                TextColor="#FFFFFF"
+                                FontSize="20"
+                                FontAttributes="Bold"
+                                VerticalOptions="Center" />
+                    </Grid>
+                </VerticalStackLayout>
+
+                <!-- Estudio + botón Agregar -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Estudio"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <Border Grid.Column="0"
+                                Stroke="#8C8C8C"
+                                StrokeThickness="1"
+                                BackgroundColor="#FFFFFF"
+                                Padding="14,0"
+                                HeightRequest="44"
+                                StrokeShape="RoundRectangle 22">
+                            <Picker x:Name="StudyPicker"
+                                    Title="--- Seleccionar ---"
+                                    TitleColor="#6B7280"
+                                    TextColor="#374151"
+                                    FontSize="14"
+                                    ItemDisplayBinding="{Binding Name}"
+                                    BackgroundColor="Transparent"
+                                    VerticalOptions="Center" />
+                        </Border>
+
+                        <Button Grid.Column="1"
+                                Text="Agregar"
+                                Clicked="OnAddStudyClicked"
+                                HeightRequest="44"
+                                CornerRadius="22"
+                                Padding="20,0"
+                                TextColor="#FFFFFF"
+                                FontSize="14"
+                                FontAttributes="Bold"
+                                VerticalOptions="Center">
+                            <Button.Background>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                    <GradientStop Color="#16B8EB" Offset="0.0" />
+                                    <GradientStop Color="#058EC2" Offset="1.0" />
+                                </LinearGradientBrush>
+                            </Button.Background>
+                        </Button>
+                    </Grid>
+                </VerticalStackLayout>
+
+                <!-- Tabla de estudios agregados -->
+                <Border Stroke="#D1D5DB"
+                        StrokeThickness="1"
+                        BackgroundColor="#FFFFFF"
+                        StrokeShape="RoundRectangle 6"
+                        Margin="0,2,0,0">
+                    <VerticalStackLayout Spacing="0">
+                        <!-- Cabecera gris -->
+                        <Grid BackgroundColor="#D6D6D6"
+                              Padding="10,8"
+                              ColumnDefinitions="2*,Auto,Auto,30"
+                              ColumnSpacing="8">
+                            <Label Grid.Column="0"
+                                   Text="Estudio"
+                                   FontSize="13"
+                                   FontAttributes="Bold"
+                                   TextColor="#1F2937" />
+                            <Label Grid.Column="1"
+                                   Text="Costo"
+                                   FontSize="13"
+                                   FontAttributes="Bold"
+                                   TextColor="#1F2937"
+                                   HorizontalTextAlignment="End"
+                                   WidthRequest="68" />
+                            <Label Grid.Column="2"
+                                   Text="Tiempo"
+                                   FontSize="13"
+                                   FontAttributes="Bold"
+                                   TextColor="#1F2937"
+                                   HorizontalTextAlignment="Center"
+                                   WidthRequest="58" />
+                            <BoxView Grid.Column="3" Color="Transparent" />
+                        </Grid>
+
+                        <!-- Lista de estudios seleccionados -->
+                        <CollectionView x:Name="SelectedStudiesCollection"
+                                        ItemsSource="{Binding SelectedStudies}"
+                                        SelectionMode="None"
+                                        EmptyView="No hay estudios agregados.">
+                            <CollectionView.ItemTemplate>
+                                <DataTemplate>
+                                    <VerticalStackLayout Spacing="0">
+                                        <BoxView HeightRequest="1" Color="#ECECEC" />
+                                        <Grid Padding="10,8"
+                                              ColumnDefinitions="2*,Auto,Auto,30"
+                                              ColumnSpacing="8">
+                                            <Label Grid.Column="0"
+                                                   Text="{Binding Name}"
+                                                   FontSize="13"
+                                                   TextColor="#1F2937"
+                                                   VerticalOptions="Center" />
+                                            <Label Grid.Column="1"
+                                                   Text="{Binding CostFormatted}"
+                                                   FontSize="13"
+                                                   TextColor="#1F2937"
+                                                   HorizontalTextAlignment="End"
+                                                   WidthRequest="68"
+                                                   VerticalOptions="Center" />
+                                            <Label Grid.Column="2"
+                                                   Text="{Binding ApproxTime}"
+                                                   FontSize="13"
+                                                   TextColor="#1F2937"
+                                                   HorizontalTextAlignment="Center"
+                                                   WidthRequest="58"
+                                                   VerticalOptions="Center" />
+                                            <Button Grid.Column="3"
+                                                    Text="×"
+                                                    Clicked="OnRemoveStudyClicked"
+                                                    CommandParameter="{Binding .}"
+                                                    BackgroundColor="Transparent"
+                                                    TextColor="#DC2626"
+                                                    FontSize="18"
+                                                    FontAttributes="Bold"
+                                                    Padding="0"
+                                                    MinimumWidthRequest="28"
+                                                    MinimumHeightRequest="28"
+                                                    VerticalOptions="Center" />
+                                        </Grid>
+                                    </VerticalStackLayout>
+                                </DataTemplate>
+                            </CollectionView.ItemTemplate>
+                        </CollectionView>
+
+                        <!-- Total calculado -->
+                        <BoxView HeightRequest="1" Color="#D1D5DB" />
+                        <Grid BackgroundColor="#F9FAFB" Padding="12,8" ColumnDefinitions="*,Auto">
+                            <Label Grid.Column="0"
+                                   Text="Total estimado:"
+                                   FontSize="13"
+                                   FontAttributes="Bold"
+                                   TextColor="#374151" />
+                            <Label Grid.Column="1"
+                                   x:Name="TotalCostLabel"
+                                   Text="$50.00"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   TextColor="#008FB8" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Tiempo de Entrega (Fecha y Hora) -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Tiempo de Entrega"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <Border Grid.Column="0"
+                                Stroke="#8C8C8C"
+                                StrokeThickness="1"
+                                BackgroundColor="#FFFFFF"
+                                Padding="14,0"
+                                HeightRequest="44"
+                                StrokeShape="RoundRectangle 22">
+                            <DatePicker x:Name="DeliveryDatePicker"
+                                        Format="dd/MM/yyyy"
+                                        TextColor="#374151"
+                                        FontSize="14"
+                                        BackgroundColor="Transparent"
+                                        VerticalOptions="Center" />
+                        </Border>
+
+                        <Border Grid.Column="1"
+                                Stroke="#8C8C8C"
+                                StrokeThickness="1"
+                                BackgroundColor="#FFFFFF"
+                                Padding="14,0"
+                                HeightRequest="44"
+                                StrokeShape="RoundRectangle 22">
+                            <TimePicker x:Name="DeliveryTimePicker"
+                                        Format="HH:mm"
+                                        TextColor="#374151"
+                                        FontSize="14"
+                                        BackgroundColor="Transparent"
+                                        VerticalOptions="Center" />
+                        </Border>
+                    </Grid>
+                </VerticalStackLayout>
+
+                <!-- Formas de Entrega -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Formas de Entrega"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Grid ColumnDefinitions="*,*"
+                          RowDefinitions="Auto,Auto"
+                          ColumnSpacing="12"
+                          RowSpacing="6">
+                        <HorizontalStackLayout Grid.Row="0" Grid.Column="0" Spacing="6">
+                            <CheckBox x:Name="PrintedCheckBox" IsChecked="False" Color="#1677FF" />
+                            <Label Text="Impreso" FontSize="14" TextColor="#1F2937" VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Grid.Row="0" Grid.Column="1" Spacing="6">
+                            <CheckBox x:Name="EmailCheckBox" IsChecked="True" Color="#1677FF" />
+                            <Label Text="Correo Electrónico" FontSize="14" TextColor="#1F2937" VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Grid.Row="1" Grid.Column="0" Spacing="6">
+                            <CheckBox x:Name="WhatsappCheckBox" IsChecked="True" Color="#1677FF" />
+                            <Label Text="Whatsapp" FontSize="14" TextColor="#1F2937" VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+                    </Grid>
+                </VerticalStackLayout>
+
+                <!-- Error de validación -->
+                <Label x:Name="ValidationErrorLabel"
+                       IsVisible="False"
+                       TextColor="#DC2626"
+                       FontSize="13"
+                       FontAttributes="Bold" />
+
+                <!-- Footer con botones -->
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="12" Margin="0,12,0,0">
+                    <Button Grid.Column="0"
+                            Text="Cancelar"
+                            Clicked="OnCancelClicked"
+                            HeightRequest="44"
+                            CornerRadius="22"
+                            TextColor="#4B5563"
+                            FontSize="15"
+                            FontAttributes="Bold">
+                        <Button.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                <GradientStop Color="#E5E7EB" Offset="0.0" />
+                                <GradientStop Color="#B8BCC2" Offset="1.0" />
+                            </LinearGradientBrush>
+                        </Button.Background>
+                    </Button>
+
+                    <Button Grid.Column="1"
+                            x:Name="SaveButton"
+                            Text="Guardar"
+                            Clicked="OnSaveClicked"
+                            HeightRequest="44"
+                            CornerRadius="22"
+                            TextColor="#FFFFFF"
+                            FontSize="15"
+                            FontAttributes="Bold">
+                        <Button.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                <GradientStop Color="#16B8EB" Offset="0.0" />
+                                <GradientStop Color="#058EC2" Offset="1.0" />
+                            </LinearGradientBrush>
+                        </Button.Background>
+                    </Button>
+                </Grid>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

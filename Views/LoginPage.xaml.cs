@@ -63,6 +63,7 @@ public partial class LoginPage : ContentPage
             {
                 await DisplayAlert("Acceso Trabajador", $"Bienvenido al panel de personal: {email}", "Continuar");
                 // Navegación hacia la vista de trabajadores
+                await Navigation.PushAsync(new DoctorsPage());
             }
             else
             {

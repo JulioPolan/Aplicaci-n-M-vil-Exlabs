@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ex_labs.Views.DoctorsPage"
+             Title="Citas de pacientes"
+             BackgroundColor="#F4F8FB"
+             NavigationPage.HasNavigationBar="False">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24,28" Spacing="20">
+            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
+                <Border Grid.Column="0"
+                        WidthRequest="54"
+                        HeightRequest="54"
+                        BackgroundColor="#E6F2F7"
+                        StrokeThickness="0"
+                        StrokeShape="RoundRectangle 16">
+                    <Label Text="▣"
+                           TextColor="#008FB8"
+                           FontSize="30"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center" />
+                </Border>
+
+                <VerticalStackLayout Grid.Column="1" Spacing="2" VerticalOptions="Center">
+                    <Label Text="Citas de pacientes"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="#2C3E50" />
+                    <Label Text="Agenda de pacientes asignados"
+                           FontSize="13"
+                           TextColor="#5A6B7C" />
+                </VerticalStackLayout>
+
+                <Border Grid.Column="2"
+                        Padding="12,8"
+                        BackgroundColor="#FFFFFF"
+                        Stroke="#DCE7EF"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        VerticalOptions="Center">
+                    <VerticalStackLayout Spacing="0" HorizontalOptions="Center">
+                        <Label Text="{Binding AppointmentCount}"
+                               FontSize="20"
+                               FontAttributes="Bold"
+                               TextColor="#008FB8"
+                               HorizontalTextAlignment="Center" />
+                        <Label Text="citas"
+                               FontSize="10"
+                               TextColor="#5A6B7C" />
+                    </VerticalStackLayout>
+                </Border>
+            </Grid>
+
+            <Border Padding="14,4"
+                    BackgroundColor="White"
+                    Stroke="#DCE7EF"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14">
+                <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="8">
+                    <Label Grid.Column="0"
+                           Text="⌕"
+                           FontSize="28"
+                           TextColor="#008FB8"
+                           VerticalOptions="Center" />
+                    <Entry Grid.Column="1"
+                           Placeholder="Buscar por paciente o tipo de cita"
+                           Text="{Binding SearchText}"
+                           TextChanged="OnSearchTextChanged"
+                           ClearButtonVisibility="WhileEditing"
+                           BackgroundColor="Transparent"
+                           VerticalOptions="Center" />
+                    <Button Grid.Column="2"
+                            Text="Filtrar"
+                            Clicked="OnFilterClicked"
+                            BackgroundColor="#E6F2F7"
+                            TextColor="#006B8F"
+                            CornerRadius="10"
+                            Padding="12,8"
+                            VerticalOptions="Center" />
+                </Grid>
+            </Border>
+
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                <Label Grid.Column="0"
+                       Text="Agenda de hoy"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="#2C3E50"
+                       VerticalOptions="Center" />
+
+                <Button Grid.Column="1"
+                        Text="+ Nueva Entrada"
+                        Clicked="OnCreateEntryClicked"
+                        BackgroundColor="#008FB8"
+                        TextColor="White"
+                        FontSize="13"
+                        FontAttributes="Bold"
+                        CornerRadius="12"
+                        Padding="14,8"
+                        VerticalOptions="Center" />
+            </Grid>
+
+            <CollectionView ItemsSource="{Binding FilteredAppointments}"
+                            SelectionMode="None"
+                            EmptyView="No se encontraron citas con esos criterios">
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout Orientation="Vertical" ItemSpacing="14" />
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Padding="16"
+                                BackgroundColor="White"
+                                Stroke="#DCE7EF"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 18">
+                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
+                                <Border Grid.Column="0"
+                                        WidthRequest="58"
+                                        HeightRequest="58"
+                                        BackgroundColor="#E6F2F7"
+                                        StrokeThickness="0"
+                                        StrokeShape="RoundRectangle 29"
+                                        VerticalOptions="Start">
+                                    <Label Text="{Binding Initials}"
+                                           FontSize="18"
+                                           FontAttributes="Bold"
+                                           TextColor="#008FB8"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center" />
+                                </Border>
+
+                                <VerticalStackLayout Grid.Column="1" Spacing="5">
+                                    <Label Text="{Binding PatientName}"
+                                           FontSize="17"
+                                           FontAttributes="Bold"
+                                           TextColor="#2C3E50" />
+                                    <Label Text="{Binding AppointmentType}"
+                                           FontSize="14"
+                                           TextColor="#006B8F" />
+                                    <Label Text="{Binding Date}"
+                                           FontSize="12"
+                                           TextColor="#5A6B7C" />
+                                    <HorizontalStackLayout Spacing="8">
+                                        <Label Text="●"
+                                               FontSize="12"
+                                               TextColor="#26A269"
+                                               VerticalOptions="Center" />
+                                        <Label Text="{Binding Time}"
+                                               FontSize="12"
+                                               TextColor="#5A6B7C" />
+                                    </HorizontalStackLayout>
+                                </VerticalStackLayout>
+
+                                <Button Grid.Column="2"
+                                        Text="Ver cita"
+                                        Clicked="OnAppointmentSelected"
+                                        CommandParameter="{Binding .}"
+                                        BackgroundColor="#008FB8"
+                                        TextColor="White"
+                                        CornerRadius="10"
+                                        Padding="12,8"
+                                        VerticalOptions="Center" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

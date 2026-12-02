@@ -3,6 +3,14 @@
     "Windows Machine": {
       "commandName": "MsixPackage",
       "nativeDebugging": false
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    },
+    "MEMU": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\Microvirt\\MEmu\\MEmu.exe"
     }
   }
 }
