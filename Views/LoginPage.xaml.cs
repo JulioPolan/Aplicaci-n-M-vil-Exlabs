@@ -2,10 +2,14 @@ namespace Ex_labs.Views;
 
 public partial class LoginPage : ContentPage
 {
+    private readonly Supabase.Client _supabase;
+    private readonly IServiceProvider _services;
     private string _selectedRole = "Patient";
 
-    public LoginPage()
+    public LoginPage(Supabase.Client supabase, IServiceProvider services)
     {
+        _supabase = supabase;
+        _services = services;
         InitializeComponent();
         UpdateRoleVisualState();
     }
@@ -56,19 +60,19 @@ public partial class LoginPage : ContentPage
 
         try
         {
-            // Aquí irá tu llamada real al servicio de autenticación / API
-            await Task.Delay(500);
+            await _supabase.InitializeAsync();
 
             if (_selectedRole == "Worker")
             {
                 await DisplayAlert("Acceso Trabajador", $"Bienvenido al panel de personal: {email}", "Continuar");
-                // Navegación hacia la vista de trabajadores
-                await Navigation.PushAsync(new DoctorsPage());
+                var doctorsPage = _services.GetService<DoctorsPage>() ?? new DoctorsPage(_supabase, _services);
+                await Navigation.PushAsync(doctorsPage);
             }
             else
             {
                 await DisplayAlert("Acceso Paciente", $"Bienvenido a Ex-labs: {email}", "Continuar");
-                // Navegación hacia la vista de pacientes
+                var patientPage = _services.GetService<PatientPage>() ?? new PatientPage(_supabase);
+                await Navigation.PushAsync(patientPage);
             }
         }
         catch (Exception ex)

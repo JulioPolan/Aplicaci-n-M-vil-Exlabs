@@ -1,10 +1,10 @@
-<api type="debug" assembly-name="Ex-labs" mvid="5c30e52d4c4a462a9a8eddf36ce31dde">
+<api type="debug" assembly-name="Ex-labs" mvid="90e148faa3e247849481c1c971664739">
   <java-to-managed>
-    <entry java-name="crc647545773032bce90a/MainActivity" managed-name="Ex_labs.MainActivity, Ex-labs" managed-type-token-id="33554444" />
-    <entry java-name="crc647545773032bce90a/MainApplication" managed-name="Ex_labs.MainApplication, Ex-labs" managed-type-token-id="33554445" />
+    <entry java-name="crc647545773032bce90a/MainActivity" managed-name="Ex_labs.MainActivity, Ex-labs" managed-type-token-id="33554442" />
+    <entry java-name="crc647545773032bce90a/MainApplication" managed-name="Ex_labs.MainApplication, Ex-labs" managed-type-token-id="33554443" />
   </java-to-managed>
   <managed-to-java>
-    <entry java-name="crc647545773032bce90a/MainActivity" managed-name="Ex_labs.MainActivity, Ex-labs" managed-type-token-id="33554444" />
-    <entry java-name="crc647545773032bce90a/MainApplication" managed-name="Ex_labs.MainApplication, Ex-labs" managed-type-token-id="33554445" />
+    <entry java-name="crc647545773032bce90a/MainActivity" managed-name="Ex_labs.MainActivity, Ex-labs" managed-type-token-id="33554442" />
+    <entry java-name="crc647545773032bce90a/MainApplication" managed-name="Ex_labs.MainApplication, Ex-labs" managed-type-token-id="33554443" />
   </managed-to-java>
 </api>

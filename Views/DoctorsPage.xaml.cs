@@ -1,9 +1,13 @@
 using System.Collections.ObjectModel;
+using Supabase.Postgrest.Attributes;
+using Supabase.Postgrest.Models;
 
 namespace Ex_labs.Views;
 
 public partial class DoctorsPage : ContentPage
 {
+    private readonly Supabase.Client _supabase;
+    private readonly IServiceProvider _services;
     private readonly ObservableCollection<AppointmentItem> _allAppointments = new();
 
     public ObservableCollection<AppointmentItem> FilteredAppointments { get; } = new();
@@ -12,22 +16,82 @@ public partial class DoctorsPage : ContentPage
 
     public string SearchText { get; set; } = string.Empty;
 
-    public DoctorsPage()
+    public DoctorsPage(Supabase.Client supabase, IServiceProvider services)
     {
+        _supabase = supabase;
+        _services = services;
         InitializeComponent();
-        LoadAppointments();
         BindingContext = this;
     }
 
-    private void LoadAppointments()
+    protected override async void OnAppearing()
     {
-        _allAppointments.Add(new AppointmentItem("María González", "Consulta de seguimiento", "Hoy, 15 de octubre", "09:00 a. m."));
-        _allAppointments.Add(new AppointmentItem("Carlos Ramírez", "Resultados de laboratorio", "Hoy, 15 de octubre", "10:30 a. m."));
-        _allAppointments.Add(new AppointmentItem("Sofía Torres", "Consulta general", "Hoy, 15 de octubre", "12:00 p. m."));
-        _allAppointments.Add(new AppointmentItem("Miguel Herrera", "Control de tratamiento", "Hoy, 15 de octubre", "03:00 p. m."));
-        _allAppointments.Add(new AppointmentItem("Valentina Cruz", "Primera consulta", "Mañana, 16 de octubre", "08:30 a. m."));
+        base.OnAppearing();
+        await LoadAppointmentsFromSupabaseAsync();
+    }
 
-        FilterAppointments();
+    private async Task LoadAppointmentsFromSupabaseAsync()
+    {
+        try
+        {
+            await _supabase.InitializeAsync();
+
+            var appointmentsResponse = await _supabase
+                .From<Appointment>()
+                .Order("appointment_date", Supabase.Postgrest.Constants.Ordering.Ascending)
+                .Order("start_time", Supabase.Postgrest.Constants.Ordering.Ascending)
+                .Get();
+
+            var appointments = appointmentsResponse.Models;
+
+            var patientIds = appointments
+                .Where(a => a.PatientId.HasValue)
+                .Select(a => a.PatientId!.Value)
+                .Distinct()
+                .ToList();
+
+            Dictionary<Guid, string> patientNames = new();
+
+            if (patientIds.Count > 0)
+            {
+                var patientsResponse = await _supabase
+                    .From<PatientSummary>()
+                    .Filter("id", Supabase.Postgrest.Constants.Operator.In, patientIds)
+                    .Get();
+
+                patientNames = patientsResponse.Models
+                    .ToDictionary(p => p.Id, p => p.FullName ?? "Paciente sin nombre");
+            }
+
+            _allAppointments.Clear();
+
+            foreach (var appt in appointments)
+            {
+                string patientName = appt.PatientId.HasValue && patientNames.TryGetValue(appt.PatientId.Value, out var name)
+                    ? name
+                    : $"Cita #{appt.AppointmentCode}";
+
+                string appointmentType = string.IsNullOrWhiteSpace(appt.Reason)
+                    ? (appt.Status ?? "Consulta")
+                    : appt.Reason;
+
+                string formattedDate = appt.AppointmentDate.HasValue
+                    ? appt.AppointmentDate.Value.ToString("dd 'de' MMMM", new System.Globalization.CultureInfo("es-ES"))
+                    : "Sin fecha";
+
+                string formattedTime = appt.StartTime.HasValue
+                    ? appt.StartTime.Value.ToString("hh:mm tt", new System.Globalization.CultureInfo("es-ES"))
+                    : "Sin hora";
+
+                _allAppointments.Add(new AppointmentItem(patientName, appointmentType, formattedDate, formattedTime));
+            }
+
+            FilterAppointments();
+        }
+        catch (Exception ex)
+        {
+            await DisplayAlert("Error", $"No se pudieron cargar las citas: {ex.Message}", "OK");
+        }
     }
 
     private void OnSearchTextChanged(object sender, TextChangedEventArgs e)
@@ -91,10 +155,20 @@ public partial class DoctorsPage : ContentPage
 
     private async void OnCreateEntryClicked(object sender, EventArgs e)
     {
-        await Navigation.PushAsync(new Appointments_Doctor());
+        var modalPage = _services.GetService<Appointments_Doctor>() ?? new Appointments_Doctor(_supabase, _services);
+        await Navigation.PushAsync(modalPage);
     }
 }
 
+[Table("patients")]
+public sealed class PatientSummary : BaseModel
+{
+    [PrimaryKey("id", false)]
+    public Guid Id { get; set; }
+
+    [Column("full_name")]
+    public string? FullName { get; set; }
+}
 
 public sealed class AppointmentItem
 {

@@ -1,21 +1,21 @@
 using System.Collections.ObjectModel;
-using System.Net.Http.Json;
 
 namespace Ex_labs.Views;
 
 public partial class Appointments_Doctor : ContentPage
 {
-    // Usa 10.0.2.2 en el emulador de Android para apuntar a localhost de tu PC
-    private const string ApiBaseUrl = "http://10.0.2.2:3000/api";
-    private static readonly HttpClient _httpClient = new();
+    private readonly Supabase.Client _supabase;
+    private readonly IServiceProvider _services;
 
     public ObservableCollection<SelectOptionItem> Patients { get; } = new();
     public ObservableCollection<SelectOptionItem> Doctors { get; } = new();
     public ObservableCollection<StudyCatalogOption> StudyCatalog { get; } = new();
     public ObservableCollection<StudyCatalogOption> SelectedStudies { get; } = new();
 
-    public Appointments_Doctor()
+    public Appointments_Doctor(Supabase.Client supabase, IServiceProvider services)
     {
+        _supabase = supabase;
+        _services = services;
         InitializeComponent();
         BindingContext = this;
 
@@ -127,30 +127,20 @@ public partial class Appointments_Doctor : ContentPage
         var doctor = DoctorPicker.SelectedItem as SelectOptionItem;
         DateTime selectedDate = DeliveryDatePicker.Date ?? DateTime.Today;
         TimeSpan selectedTime = DeliveryTimePicker.Time ?? TimeSpan.Zero;
-        DateTime deliveryDateTime = selectedDate.Add(selectedTime);
 
-        var deliveryMethods = new List<string>();
-        if (PrintedCheckBox.IsChecked) deliveryMethods.Add("Impreso");
-        if (EmailCheckBox.IsChecked) deliveryMethods.Add("Correo Electronico");
-        if (WhatsappCheckBox.IsChecked) deliveryMethods.Add("Whatsapp");
+        string studiesSummary = string.Join(", ", SelectedStudies.Select(s => s.Name));
 
-        var payload = new
+        Guid? patientGuid = Guid.TryParse(patient.Id, out var parsedPatientId) ? parsedPatientId : null;
+        Guid? doctorGuid = doctor is not null && Guid.TryParse(doctor.Id, out var parsedDoctorId) ? parsedDoctorId : null;
+
+        var newAppointment = new Appointment
         {
-            patientId = patient.Id,
-            patientName = patient.Name,
-            patientAge = patient.Age ?? 30,
-            patientGender = patient.Gender ?? "Masculino",
-            doctorId = doctor?.Id ?? string.Empty,
-            doctorName = doctor?.Name ?? "Sin asignar",
-            studies = SelectedStudies.Select(s => new
-            {
-                id = s.Id,
-                name = s.Name,
-                cost = s.Cost,
-                approxTime = s.ApproxTime
-            }).ToList(),
-            deliveryAt = deliveryDateTime.ToString("yyyy-MM-dd HH:mm:ss"),
-            deliveryMethods
+            PatientId = patientGuid,
+            DoctorId = doctorGuid,
+            AppointmentDate = DateOnly.FromDateTime(selectedDate),
+            StartTime = TimeOnly.FromTimeSpan(selectedTime),
+            Reason = string.IsNullOrWhiteSpace(studiesSummary) ? "Consulta general" : studiesSummary,
+            Status = "Pendiente"
         };
 
         try
@@ -158,20 +148,15 @@ public partial class Appointments_Doctor : ContentPage
             SaveButton.IsEnabled = false;
             SaveButton.Text = "Guardando...";
 
-            HttpResponseMessage response = await _httpClient.PostAsJsonAsync($"{ApiBaseUrl}/entries", payload);
+            await _supabase.InitializeAsync();
+            await _supabase.From<Appointment>().Insert(newAppointment);
 
-            if (!response.IsSuccessStatusCode)
-            {
-                ShowError($"Error del servidor ({(int)response.StatusCode}) al guardar la entrada.");
-                return;
-            }
-
-            await DisplayAlert("Guardado", "La entrada se registró correctamente.", "Aceptar");
+            await DisplayAlert("Guardado", "La cita se registró correctamente en Supabase.", "Aceptar");
             await Navigation.PopAsync();
         }
         catch (Exception ex)
         {
-            ShowError($"No se pudo conectar con Node.js: {ex.Message}");
+            ShowError($"Error al guardar en Supabase: {ex.Message}");
         }
         finally
         {
@@ -185,10 +170,13 @@ public partial class Appointments_Doctor : ContentPage
         if (Navigation.NavigationStack.Count > 1)
         {
             await Navigation.PopAsync();
+            return;
         }
-        else if (Application.Current is not null)
+
+        var doctorsPage = _services.GetService<DoctorsPage>() ?? new DoctorsPage(_supabase, _services);
+        if (Application.Current?.Windows.FirstOrDefault() is Window window)
         {
-            Application.Current.MainPage = new NavigationPage(new DoctorsPage());
+            window.Page = new NavigationPage(doctorsPage);
         }
     }
 

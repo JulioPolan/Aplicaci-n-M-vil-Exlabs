@@ -5,15 +5,19 @@ namespace Ex_labs
 {
   public partial class App : Application
   {
-    public App()
-    {
-      InitializeComponent();
+        private readonly IServiceProvider _services;
 
-            //LoginPage();
-            //DoctorsPage();
-            //Appointments_Doctor();
-            //PatientPage():
-            MainPage = new NavigationPage(new PatientPage());
+        public App(IServiceProvider services)
+        {
+            _services = services;
+            InitializeComponent();
         }
-  }
+
+        protected override Window CreateWindow(IActivationState? activationState)
+        {
+            // Cambia a LoginPage o DoctorsPage si quieres probar otro inicio
+            var startPage = _services.GetRequiredService<PatientPage>();
+            return new Window(new NavigationPage(startPage));
+        }
+    }
 }
