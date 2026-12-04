@@ -277,6 +277,6 @@ public sealed class UserRecord : BaseModel
     [Column("is_active")]
     public bool? IsActive { get; set; }
 
-    [Column("created_at")]
-    public DateTimeOffset? CreatedAt { get; set; }
+    [Column("password_hash")]
+    public string? PasswordHash { get; set; }
 }

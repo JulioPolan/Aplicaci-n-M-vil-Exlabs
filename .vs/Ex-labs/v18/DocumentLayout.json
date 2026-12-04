@@ -1,76 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\",
+  "WorkspaceRootPath": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\views\\patient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\views\\patientappointmentmodal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\models\\patientrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:models\\patientrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\patientappointmentmodal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patientappointmentmodal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\views\\doctorspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\doctorspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\models\\userrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:models\\userrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\views\\patientappointmentmodal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patientappointmentmodal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\views\\patient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\models\\userrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:models\\userrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\views\\appointmentsmodal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\appointmentsmodal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UTS2026\\.copilot\\plans\\plan-pantalla-de-listado-de-doctores.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.401\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\uts2026\\documents\\rene\\aplicaci-n-m-vil-exlabs\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -84,16 +57,18 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\App.xaml.cs",
               "RelativeDocumentMoniker": "App.xaml.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\App.xaml.cs",
               "RelativeToolTip": "App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T17:52:21.983Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Bookmark",
@@ -125,207 +100,141 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UserRecord.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Models\\UserRecord.cs",
-              "RelativeDocumentMoniker": "Models\\UserRecord.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Models\\UserRecord.cs",
-              "RelativeToolTip": "Models\\UserRecord.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:58:34.976Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "DoctorsPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\DoctorsPage.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\DoctorsPage.xaml.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\DoctorsPage.xaml.cs",
-              "RelativeToolTip": "Views\\DoctorsPage.xaml.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAEwGAAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:33:41.758Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "PatientAppointmentModal.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\PatientAppointmentModal.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\PatientAppointmentModal.xaml.cs",
               "RelativeDocumentMoniker": "Views\\PatientAppointmentModal.xaml.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\PatientAppointmentModal.xaml.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\PatientAppointmentModal.xaml.cs",
               "RelativeToolTip": "Views\\PatientAppointmentModal.xaml.cs",
-              "ViewState": "AgIAAMAAAAAAAAAAAADwv9cAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAiwBgBAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T17:59:50.905Z"
+              "WhenOpened": "2026-12-04T20:06:30.535Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "PatientAppointmentModal.xaml",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\PatientAppointmentModal.xaml",
-              "RelativeDocumentMoniker": "Views\\PatientAppointmentModal.xaml",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\PatientAppointmentModal.xaml",
-              "RelativeToolTip": "Views\\PatientAppointmentModal.xaml",
-              "ViewState": "AgIAADwAAAAAAAAAAAAUwFsAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-04T17:59:03.96Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Patient.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\Patient.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\Patient.xaml.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\Patient.xaml.cs",
-              "RelativeToolTip": "Views\\Patient.xaml.cs",
-              "ViewState": "AgIAAMYAAAAAAAAAAAAAwM0AAAAqAAAAAAAAAA==",
+              "Title": "UserRecord.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\UserRecord.cs",
+              "RelativeDocumentMoniker": "Models\\UserRecord.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\UserRecord.cs",
+              "RelativeToolTip": "Models\\UserRecord.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowB4AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T18:14:00.747Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T19:54:46.496Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Patient.xaml",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\Patient.xaml",
-              "RelativeDocumentMoniker": "Views\\Patient.xaml",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\Patient.xaml",
-              "RelativeToolTip": "Views\\Patient.xaml",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAIwFsAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T18:13:36.05Z"
+              "DocumentIndex": 1,
+              "Title": "PatientRecord.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\PatientRecord.cs",
+              "RelativeDocumentMoniker": "Models\\PatientRecord.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\PatientRecord.cs",
+              "RelativeToolTip": "Models\\PatientRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T19:48:57.216Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Appointment.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Models\\Appointment.cs",
-              "RelativeDocumentMoniker": "Models\\Appointment.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Models\\Appointment.cs",
-              "RelativeToolTip": "Models\\Appointment.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwCgAAAABAAAAAAAAAA==",
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T19:43:55.954Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAuwG8AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T21:10:49.785Z"
+              "WhenOpened": "2026-12-04T19:33:01.495Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "Views\\LoginPage.xaml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAuwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T19:32:48.027Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "AppointmentsModal.xaml",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\AppointmentsModal.xaml",
-              "RelativeDocumentMoniker": "Views\\AppointmentsModal.xaml",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Views\\AppointmentsModal.xaml",
-              "RelativeToolTip": "Views\\AppointmentsModal.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T17:13:15.978Z"
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T18:38:04.785Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "AppShell.xaml",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\AppShell.xaml",
-              "RelativeDocumentMoniker": "AppShell.xaml",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\AppShell.xaml",
-              "RelativeToolTip": "AppShell.xaml",
+              "Title": "MainApplication.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Platforms\\Android\\MainApplication.cs",
+              "RelativeDocumentMoniker": "Platforms\\Android\\MainApplication.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Platforms\\Android\\MainApplication.cs",
+              "RelativeToolTip": "Platforms\\Android\\MainApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T18:40:00.498Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\App.xaml",
+              "RelativeToolTip": "App.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-26T17:52:21.976Z"
+              "WhenOpened": "2026-11-26T17:52:21.994Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "plan-pantalla-de-listado-de-doctores.md [Versi\u00F3n preliminar]",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\.copilot\\plans\\plan-pantalla-de-listado-de-doctores.md",
-              "RelativeDocumentMoniker": "..\\..\\..\\.copilot\\plans\\plan-pantalla-de-listado-de-doctores.md",
-              "ToolTip": "C:\\Users\\UTS2026\\.copilot\\plans\\plan-pantalla-de-listado-de-doctores.md [Versi\u00F3n preliminar]",
-              "RelativeToolTip": "..\\..\\..\\.copilot\\plans\\plan-pantalla-de-listado-de-doctores.md [Versi\u00F3n preliminar]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-12-02T16:33:38.218Z",
-              "EditorCaption": " [Versi\u00F3n preliminar]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "README.md",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\README.md",
-              "RelativeDocumentMoniker": "README.md",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\README.md",
-              "RelativeToolTip": "README.md",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-11-26T20:54:19.797Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AppShell.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\AppShell.xaml.cs",
-              "RelativeDocumentMoniker": "AppShell.xaml.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\AppShell.xaml.cs",
-              "RelativeToolTip": "AppShell.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T17:52:21.963Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Microsoft.NET.EolTargetFrameworks.targets",
-              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.401\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
-              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.401\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.EolTargetFrameworks.targets",
-              "ViewState": "AgIAABUAAAAAAAAAAAAEwCUAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-11-26T17:52:34.838Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "MainActivity.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Platforms\\Android\\MainActivity.cs",
-              "RelativeDocumentMoniker": "Platforms\\Android\\MainActivity.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Platforms\\Android\\MainActivity.cs",
-              "RelativeToolTip": "Platforms\\Android\\MainActivity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T18:38:04.785Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "MainApplication.cs",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Platforms\\Android\\MainApplication.cs",
-              "RelativeDocumentMoniker": "Platforms\\Android\\MainApplication.cs",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Platforms\\Android\\MainApplication.cs",
-              "RelativeToolTip": "Platforms\\Android\\MainApplication.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T18:40:00.498Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\App.xaml",
-              "RelativeDocumentMoniker": "App.xaml",
-              "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\App.xaml",
-              "RelativeToolTip": "App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-26T17:52:21.994Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "global.json",
               "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\global.json",
-              "RelativeDocumentMoniker": "global.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\global.json",
               "ToolTip": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\global.json",
-              "RelativeToolTip": "global.json",
+              "RelativeToolTip": "..\\..\\..\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\global.json",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-26T19:00:06.905Z"
+              "WhenOpened": "2026-11-26T19:00:06.905Z",
+              "OwnerCaption": "%3"
             }
           ]
         },

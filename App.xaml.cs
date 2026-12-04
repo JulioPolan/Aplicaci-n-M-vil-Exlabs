@@ -15,8 +15,7 @@ namespace Ex_labs
 
         protected override Window CreateWindow(IActivationState? activationState)
         {
-            // Cambia a LoginPage o DoctorsPage si quieres probar otro inicio
-            var startPage = _services.GetRequiredService<PatientPage>();
+            var startPage = _services.GetRequiredService<LoginPage>();
             return new Window(new NavigationPage(startPage));
         }
     }

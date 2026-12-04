@@ -693,7 +693,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -3588,7 +3588,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -6483,7 +6483,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -8686,7 +8686,7 @@
         }
       }
     },
-    "net10.0-android/iossimulator-x64": {
+    "net10.0-android/ios-arm64": {
       "BirdMessenger/4.0.0": {
         "type": "package",
         "compile": {
@@ -9378,7 +9378,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -12273,7 +12273,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -15168,7 +15168,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -18034,7 +18034,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -18909,7 +18909,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -19784,7 +19784,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -19996,7 +19996,7 @@
         }
       }
     },
-    "net10.0-ios/iossimulator-x64": {
+    "net10.0-ios/ios-arm64": {
       "BirdMessenger/4.0.0": {
         "type": "package",
         "compile": {
@@ -20659,7 +20659,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -21534,7 +21534,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -22409,7 +22409,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -23284,7 +23284,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -24159,7 +24159,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -25034,7 +25034,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -25246,7 +25246,7 @@
         }
       }
     },
-    "net10.0-maccatalyst/iossimulator-x64": {
+    "net10.0-maccatalyst/ios-arm64": {
       "BirdMessenger/4.0.0": {
         "type": "package",
         "compile": {
@@ -25909,7 +25909,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -26784,7 +26784,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -27659,7 +27659,7 @@
           "buildTransitive/Microsoft.Maui.Resizetizer.targets": {}
         }
       },
-      "Microsoft.NET.ILLink.Tasks/10.0.12": {
+      "Microsoft.NET.ILLink.Tasks/10.0.15": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -31575,7 +31575,7 @@
         }
       }
     },
-    "net10.0-windows10.0.19041.0/iossimulator-x64": {
+    "net10.0-windows10.0.19041.0/ios-arm64": {
       "BirdMessenger/4.0.0": {
         "type": "package",
         "compile": {
@@ -36734,10 +36734,10 @@
         "microsoft.maui.resizetizer.nuspec"
       ]
     },
-    "Microsoft.NET.ILLink.Tasks/10.0.12": {
-      "sha512": "xi+BDjFpW+Sb+MHFHaH6Y/gV9I8BluFwRXc1QyCdoZbIK26eNiBeFuMTe/FMwc33G1wdHCyDg7CVTmb8OdQrMQ==",
+    "Microsoft.NET.ILLink.Tasks/10.0.15": {
+      "sha512": "u0WnRcZgBZYHlVFpbe/3Adpmb9rmNJ8/fmEwqc/xjB7fFppq+gfaLJd3Sdaw+J02zV0eP/T9dneQ3Dv5jWw6bw==",
       "type": "package",
-      "path": "microsoft.net.illink.tasks/10.0.12",
+      "path": "microsoft.net.illink.tasks/10.0.15",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -36750,7 +36750,7 @@
         "build/Microsoft.NET.ILLink.Analyzers.props",
         "build/Microsoft.NET.ILLink.Tasks.props",
         "build/Microsoft.NET.ILLink.targets",
-        "microsoft.net.illink.tasks.10.0.12.nupkg.sha512",
+        "microsoft.net.illink.tasks.10.0.15.nupkg.sha512",
         "microsoft.net.illink.tasks.nuspec",
         "tools/net/ILLink.Tasks.deps.json",
         "tools/net/ILLink.Tasks.dll",
@@ -41301,7 +41301,7 @@
       "Microsoft.Extensions.Logging.Debug >= 10.0.0",
       "Microsoft.Maui.Controls >= 10.0.130",
       "Microsoft.Maui.Controls.Compatibility >= 10.0.130",
-      "Microsoft.NET.ILLink.Tasks >= 10.0.12",
+      "Microsoft.NET.ILLink.Tasks >= 10.0.15",
       "Supabase >= 8.15.0",
       "Supabase.Extensions.DependencyInjection >= 8.15.0"
     ],
@@ -41309,7 +41309,7 @@
       "Microsoft.Extensions.Logging.Debug >= 10.0.0",
       "Microsoft.Maui.Controls >= 10.0.130",
       "Microsoft.Maui.Controls.Compatibility >= 10.0.130",
-      "Microsoft.NET.ILLink.Tasks >= 10.0.12",
+      "Microsoft.NET.ILLink.Tasks >= 10.0.15",
       "Supabase >= 8.15.0",
       "Supabase.Extensions.DependencyInjection >= 8.15.0"
     ],
@@ -41317,7 +41317,7 @@
       "Microsoft.Extensions.Logging.Debug >= 10.0.0",
       "Microsoft.Maui.Controls >= 10.0.130",
       "Microsoft.Maui.Controls.Compatibility >= 10.0.130",
-      "Microsoft.NET.ILLink.Tasks >= 10.0.12",
+      "Microsoft.NET.ILLink.Tasks >= 10.0.15",
       "Supabase >= 8.15.0",
       "Supabase.Extensions.DependencyInjection >= 8.15.0"
     ],
@@ -41330,24 +41330,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\UTS2026\\.nuget\\packages\\": {},
+    "C:\\Users\\mahat\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Ex-labs.csproj",
+      "projectUniqueName": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Ex-labs.csproj",
       "projectName": "Ex-labs",
-      "projectPath": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\Ex-labs.csproj",
-      "packagesPath": "C:\\Users\\UTS2026\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\obj\\",
+      "projectPath": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Ex-labs.csproj",
+      "packagesPath": "C:\\Users\\mahat\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\obj\\",
       "projectStyle": "PackageReference",
       "crossTargeting": true,
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\UTS2026\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\mahat\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -41369,12 +41369,12 @@
           "projectReferences": {}
         },
         "net10.0-ios": {
-          "framework": "net10.0-ios27.2",
+          "framework": "net10.0-ios26.0",
           "targetAlias": "net10.0-ios",
           "projectReferences": {}
         },
         "net10.0-maccatalyst": {
-          "framework": "net10.0-maccatalyst27.2",
+          "framework": "net10.0-maccatalyst26.0",
           "targetAlias": "net10.0-maccatalyst",
           "projectReferences": {}
         },
@@ -41394,7 +41394,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0-android": {
@@ -41416,7 +41416,7 @@
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[10.0.12, )",
+            "version": "[10.0.15, )",
             "autoReferenced": true
           },
           "Supabase": {
@@ -41441,8 +41441,20 @@
         "warn": true,
         "downloadDependencies": [
           {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[10.0.15, 10.0.15]"
+            "name": "Microsoft.Android.Ref.36",
+            "version": "[36.1.118, 36.1.118]"
+          },
+          {
+            "name": "Microsoft.Android.Runtime.36.android",
+            "version": "[36.1.118, 36.1.118]"
+          },
+          {
+            "name": "Microsoft.Android.Runtime.Mono.36.android-arm64",
+            "version": "[36.1.118, 36.1.118]"
+          },
+          {
+            "name": "Microsoft.Android.Runtime.Mono.36.android-x64",
+            "version": "[36.1.118, 36.1.118]"
           }
         ],
         "frameworkReferences": {
@@ -41456,7 +41468,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -41733,7 +41745,7 @@
         }
       },
       "net10.0-ios": {
-        "framework": "net10.0-ios27.2",
+        "framework": "net10.0-ios26.0",
         "targetAlias": "net10.0-ios",
         "dependencies": {
           "Microsoft.Extensions.Logging.Debug": {
@@ -41751,7 +41763,7 @@
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[10.0.12, )",
+            "version": "[10.0.15, )",
             "autoReferenced": true
           },
           "Supabase": {
@@ -41776,8 +41788,16 @@
         "warn": true,
         "downloadDependencies": [
           {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[10.0.15, 10.0.15]"
+            "name": "Microsoft.iOS.Ref.net10.0_26.0",
+            "version": "[26.0.11017, 26.0.11017]"
+          },
+          {
+            "name": "Microsoft.iOS.Runtime.ios.net10.0_26.0",
+            "version": "[26.0.11017, 26.0.11017]"
+          },
+          {
+            "name": "Microsoft.iOS.Runtime.ios-arm64.net10.0_26.0",
+            "version": "[26.0.11017, 26.0.11017]"
           }
         ],
         "frameworkReferences": {
@@ -41791,7 +41811,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -42068,7 +42088,7 @@
         }
       },
       "net10.0-maccatalyst": {
-        "framework": "net10.0-maccatalyst27.2",
+        "framework": "net10.0-maccatalyst26.0",
         "targetAlias": "net10.0-maccatalyst",
         "dependencies": {
           "Microsoft.Extensions.Logging.Debug": {
@@ -42086,7 +42106,7 @@
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[10.0.12, )",
+            "version": "[10.0.15, )",
             "autoReferenced": true
           },
           "Supabase": {
@@ -42112,8 +42132,16 @@
         "warn": true,
         "downloadDependencies": [
           {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[10.0.15, 10.0.15]"
+            "name": "Microsoft.MacCatalyst.Ref.net10.0_26.0",
+            "version": "[26.0.11017, 26.0.11017]"
+          },
+          {
+            "name": "Microsoft.MacCatalyst.Runtime.maccatalyst.net10.0_26.0",
+            "version": "[26.0.11017, 26.0.11017]"
+          },
+          {
+            "name": "Microsoft.MacCatalyst.Runtime.maccatalyst-x64.net10.0_26.0",
+            "version": "[26.0.11017, 26.0.11017]"
           }
         ],
         "frameworkReferences": {
@@ -42127,7 +42155,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -42442,7 +42470,7 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.Windows.SDK.NET.Ref",
-            "version": "[10.0.19041.57, 10.0.19041.57]"
+            "version": "[10.0.19041.87, 10.0.19041.87]"
           }
         ],
         "frameworkReferences": {
@@ -42453,7 +42481,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -42737,7 +42765,7 @@
       "android-x64": {
         "#import": []
       },
-      "iossimulator-x64": {
+      "ios-arm64": {
         "#import": []
       },
       "maccatalyst-x64": {

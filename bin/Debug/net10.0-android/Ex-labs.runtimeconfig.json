@@ -8,11 +8,11 @@
       },
       {
         "name": "Microsoft.Android",
-        "version": "**FromWorkload**"
+        "version": "36.1.118"
       },
       {
         "name": "Microsoft.Android.Runtimes",
-        "version": "**FromWorkload**"
+        "version": "36.1.118"
       }
     ],
     "configProperties": {

@@ -1,12 +1,15 @@
+using Ex_labs.Models;
+using Supabase;
+
 namespace Ex_labs.Views;
 
 public partial class LoginPage : ContentPage
 {
-    private readonly Supabase.Client _supabase;
+    private readonly Client _supabase;
     private readonly IServiceProvider _services;
     private string _selectedRole = "Patient";
 
-    public LoginPage(Supabase.Client supabase, IServiceProvider services)
+    public LoginPage(Client supabase, IServiceProvider services)
     {
         _supabase = supabase;
         _services = services;
@@ -47,10 +50,10 @@ public partial class LoginPage : ContentPage
     {
         ErrorLabel.IsVisible = false;
 
-        string email = EmailEntry.Text?.Trim() ?? string.Empty;
+        string identifier = EmailEntry.Text?.Trim() ?? string.Empty;
         string password = PasswordEntry.Text ?? string.Empty;
 
-        if (string.IsNullOrWhiteSpace(email) || string.IsNullOrWhiteSpace(password))
+        if (string.IsNullOrWhiteSpace(identifier) || string.IsNullOrWhiteSpace(password))
         {
             ShowError("Por favor ingresa tu correo/usuario y contraseña.");
             return;
@@ -64,13 +67,47 @@ public partial class LoginPage : ContentPage
 
             if (_selectedRole == "Worker")
             {
-                await DisplayAlert("Acceso Trabajador", $"Bienvenido al panel de personal: {email}", "Continuar");
+                var response = await _supabase
+                    .From<UserRecord>()
+                    .Get();
+
+                string idLower = identifier.ToLowerInvariant();
+                var doctor = response.Models.FirstOrDefault(u =>
+                    string.Equals(u.Role, "medico", StringComparison.OrdinalIgnoreCase) &&
+                    u.IsActive == true &&
+                    (
+                        (!string.IsNullOrWhiteSpace(u.Email) && u.Email.ToLowerInvariant() == idLower) ||
+                        (!string.IsNullOrWhiteSpace(u.Username) && u.Username.ToLowerInvariant() == idLower)
+                    ));
+
+                if (doctor is null || string.IsNullOrEmpty(doctor.PasswordHash) || doctor.PasswordHash != password)
+                {
+                    ShowError("Credenciales inválidas o usuario sin rol de médico activo.");
+                    return;
+                }
+
+                await DisplayAlert("Acceso Médico", $"Bienvenido Dr./Dra. {doctor.FullName}", "Continuar");
                 var doctorsPage = _services.GetService<DoctorsPage>() ?? new DoctorsPage(_supabase, _services);
                 await Navigation.PushAsync(doctorsPage);
             }
             else
             {
-                await DisplayAlert("Acceso Paciente", $"Bienvenido a Ex-labs: {email}", "Continuar");
+                var patientResponse = await _supabase
+                    .From<PatientRecord>()
+                    .Get();
+
+                string idLower = identifier.ToLowerInvariant();
+                var patient = patientResponse.Models.FirstOrDefault(p =>
+                    !string.IsNullOrWhiteSpace(p.Email) &&
+                    p.Email.ToLowerInvariant() == idLower);
+
+                if (patient is null || string.IsNullOrEmpty(patient.PasswordHash) || patient.PasswordHash != password)
+                {
+                    ShowError("Correo o contraseña de paciente incorrectos.");
+                    return;
+                }
+
+                await DisplayAlert("Acceso Paciente", $"Bienvenido {patient.FirstName} {patient.PaternalLastName}", "Continuar");
                 var patientPage = _services.GetService<PatientPage>() ?? new PatientPage(_supabase);
                 await Navigation.PushAsync(patientPage);
             }
