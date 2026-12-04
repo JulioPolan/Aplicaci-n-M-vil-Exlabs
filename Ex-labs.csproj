@@ -73,6 +73,9 @@
 	  <Compile Update="Views\AppointmentsModal.xaml.cs">
 	    <DependentUpon>AppointmentsModal.xaml</DependentUpon>
 	  </Compile>
+	  <Compile Update="Views\PatientAppointmentModal.xaml.cs">
+	    <DependentUpon>PatientAppointmentModal.xaml</DependentUpon>
+	  </Compile>
 	  <Compile Update="Views\Patient.xaml.cs">
 	    <DependentUpon>Patient.xaml</DependentUpon>
 	  </Compile>
@@ -86,6 +89,9 @@
 			<Generator>MSBuild:Compile</Generator>
 		</MauiXaml>
 		<MauiXaml Update="Views\AppointmentsModal.xaml">
+		  <Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Views\PatientAppointmentModal.xaml">
 		  <Generator>MSBuild:Compile</Generator>
 		</MauiXaml>
 		<MauiXaml Update="Views\Patient.xaml">

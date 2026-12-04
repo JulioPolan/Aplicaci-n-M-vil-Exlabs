@@ -102,6 +102,8 @@
                         VerticalOptions="Center" />
             </Grid>
 
+            
+            
             <CollectionView ItemsSource="{Binding FilteredAppointments}"
                             SelectionMode="None"
                             EmptyView="No se encontraron citas con esos criterios">

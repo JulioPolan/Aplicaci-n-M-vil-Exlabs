@@ -1,6 +1,8 @@
 using System.Collections.ObjectModel;
+using Ex_labs.Models;
 using Supabase.Postgrest.Attributes;
 using Supabase.Postgrest.Models;
+using Entry = Ex_labs.Models.Entry;
 
 namespace Ex_labs.Views;
 
@@ -25,75 +27,80 @@ public partial class PatientPage : ContentPage
     protected override async void OnAppearing()
     {
         base.OnAppearing();
-        await LoadPatientAppointmentsFromSupabaseAsync();
+        await LoadPatientEntriesFromSupabaseAsync();
     }
 
-    private async Task LoadPatientAppointmentsFromSupabaseAsync()
+    private async Task LoadPatientEntriesFromSupabaseAsync()
     {
         try
         {
             await _supabase.InitializeAsync();
 
-            var appointmentsResponse = await _supabase
-                .From<Appointment>()
-                .Order("appointment_date", Supabase.Postgrest.Constants.Ordering.Ascending)
-                .Order("start_time", Supabase.Postgrest.Constants.Ordering.Ascending)
+            var entriesResponse = await _supabase
+                .From<Entry>()
+                .Order("delivery_at", Supabase.Postgrest.Constants.Ordering.Ascending)
+                .Order("created_at", Supabase.Postgrest.Constants.Ordering.Ascending)
                 .Get();
 
-            var appointments = appointmentsResponse.Models;
+            var entries = entriesResponse.Models;
 
-            var doctorIds = appointments
-                .Where(a => a.DoctorId.HasValue)
-                .Select(a => a.DoctorId!.Value)
+            var registeredByIds = entries
+                .Where(e => e.RegisteredBy.HasValue)
+                .Select(e => e.RegisteredBy!.Value)
                 .Distinct()
                 .ToList();
 
-            Dictionary<Guid, string> doctorNames = new();
+            Dictionary<Guid, string> userNames = new();
 
-            if (doctorIds.Count > 0)
+            if (registeredByIds.Count > 0)
             {
-                var doctorsResponse = await _supabase
+                var usersResponse = await _supabase
                     .From<DoctorSummary>()
-                    .Filter("id", Supabase.Postgrest.Constants.Operator.In, doctorIds)
+                    .Filter("id", Supabase.Postgrest.Constants.Operator.In, registeredByIds)
                     .Get();
 
-                doctorNames = doctorsResponse.Models
-                    .ToDictionary(d => d.Id, d => d.FullName ?? "Médico asignado");
+                userNames = usersResponse.Models
+                    .ToDictionary(u => u.Id, u => u.FullName ?? "Usuario");
             }
 
             _allAppointments.Clear();
 
             var culture = new System.Globalization.CultureInfo("es-ES");
 
-            foreach (var appt in appointments)
+            foreach (var entry in entries)
             {
-                string appointmentType = string.IsNullOrWhiteSpace(appt.Reason)
-                    ? (appt.Status ?? "Consulta")
-                    : appt.Reason;
+                string appointmentType = string.IsNullOrWhiteSpace(entry.StudyName)
+                    ? (entry.Status ?? "Estudio")
+                    : entry.StudyName;
 
-                string formattedDate = appt.AppointmentDate.HasValue
-                    ? appt.AppointmentDate.Value.ToString("dd 'de' MMMM", culture)
+                DateTimeOffset? displayTime = entry.DeliveryAt ?? entry.CreatedAt;
+
+                string formattedDate = displayTime.HasValue
+                    ? displayTime.Value.ToLocalTime().ToString("dd 'de' MMMM", culture)
                     : "Sin fecha";
 
-                string timeShort = appt.StartTime.HasValue
-                    ? appt.StartTime.Value.ToString("hh:mm", culture)
+                string timeShort = displayTime.HasValue
+                    ? displayTime.Value.ToLocalTime().ToString("hh:mm", culture)
                     : "--:--";
 
-                string amPm = appt.StartTime.HasValue
-                    ? appt.StartTime.Value.ToString("tt", culture)
+                string amPm = displayTime.HasValue
+                    ? displayTime.Value.ToLocalTime().ToString("tt", culture)
                     : string.Empty;
 
-                string doctorName = appt.DoctorId.HasValue && doctorNames.TryGetValue(appt.DoctorId.Value, out var name)
-                    ? name
-                    : "Sin asignar";
+                string subtitle = !string.IsNullOrWhiteSpace(entry.PatientName)
+                    ? entry.PatientName
+                    : (entry.RegisteredBy.HasValue && userNames.TryGetValue(entry.RegisteredBy.Value, out var name)
+                        ? name
+                        : (entry.OrderNumber.HasValue ? $"Orden #{entry.OrderNumber}" : "Sin asignar"));
 
                 _allAppointments.Add(new PatientAppointmentItem(
+                    id: entry.Id,
                     appointmentType: appointmentType,
                     date: formattedDate,
                     timeShort: timeShort,
                     amPm: amPm,
-                    doctorName: doctorName,
-                    deliveryMethod: appt.Status ?? "Pendiente"));
+                    doctorName: subtitle,
+                    deliveryMethod: entry.Status ?? "Abierto"));
             }
 
             FilterAppointments();
@@ -102,6 +109,12 @@ public partial class PatientPage : ContentPage
         {
             await DisplayAlert("Error", $"No se pudieron cargar tus citas: {ex.Message}", "OK");
         }
+    }
+
+    private async void OnNewAppointmentClicked(object sender, EventArgs e)
+    {
+        var newApptPage = new PatientAppointmentModal(_supabase);
+        await Navigation.PushAsync(newApptPage);
     }
 
     private void OnSearchTextChanged(object sender, TextChangedEventArgs e)
@@ -117,10 +130,48 @@ public partial class PatientPage : ContentPage
             return;
         }
 
-        await DisplayAlert(
+        string details =
+            $"Fecha: {appointment.Date}\n" +
+            $"Hora: {appointment.TimeShort} {appointment.AmPm}\n" +
+            $"Paciente: {appointment.DoctorName}\n" +
+            $"Estado: {appointment.DeliveryMethod}";
+
+        string action = await DisplayActionSheet(
             appointment.AppointmentType,
-            $"Fecha: {appointment.Date}\nHora: {appointment.TimeShort} {appointment.AmPm}\nMédico: {appointment.DoctorName}\nEstado: {appointment.DeliveryMethod}",
-            "Entendido");
+            "Cerrar",
+            "Eliminar cita",
+            null,
+            details);
+
+        if (action == "Eliminar cita")
+        {
+            bool confirm = await DisplayAlert(
+                "Confirmar eliminación",
+                $"¿Deseas eliminar la cita \"{appointment.AppointmentType}\" del {appointment.Date}?",
+                "Eliminar",
+                "Cancelar");
+
+            if (!confirm)
+            {
+                return;
+            }
+
+            try
+            {
+                await _supabase.InitializeAsync();
+                await _supabase
+                    .From<Entry>()
+                    .Filter("id", Supabase.Postgrest.Constants.Operator.Equals, appointment.Id.ToString())
+                    .Delete();
+
+                await LoadPatientEntriesFromSupabaseAsync();
+                await DisplayAlert("Eliminada", "La cita se eliminó de la base de datos.", "OK");
+            }
+            catch (Exception ex)
+            {
+                await DisplayAlert("Error", $"No se pudo eliminar la cita: {ex.Message}", "OK");
+            }
+        }
     }
 
     private void FilterAppointments()
@@ -154,6 +205,7 @@ public sealed class DoctorSummary : BaseModel
 
 public sealed class PatientAppointmentItem
 {
+    public Guid Id { get; }
     public string AppointmentType { get; }
     public string Date { get; }
     public string TimeShort { get; }
@@ -162,6 +214,7 @@ public sealed class PatientAppointmentItem
     public string DeliveryMethod { get; }
 
     public PatientAppointmentItem(
+        Guid id,
         string appointmentType,
         string date,
         string timeShort,
@@ -169,6 +222,7 @@ public sealed class PatientAppointmentItem
         string doctorName,
         string deliveryMethod)
     {
+        Id = id;
         AppointmentType = appointmentType;
         Date = date;
         TimeShort = timeShort;

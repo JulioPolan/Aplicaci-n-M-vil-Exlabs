@@ -77,21 +77,27 @@
                 </Grid>
             </Border>
 
-            <!-- Título de sección -->
+            <!-- Título de sección + botón Nueva cita -->
             <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
                 <Label Grid.Column="0"
-                       Text="Próximas citas"
-                       FontSize="18"
-                       FontAttributes="Bold"
-                       TextColor="#2C3E50"
-                       VerticalOptions="Center" />
-                <Label Grid.Column="1"
-                       Text="Ordenar: Más próximas"
-                       FontSize="12"
-                       TextColor="#008FB8"
-                       VerticalOptions="Center" />
-            </Grid>
+           Text="Próximas citas"
+           FontSize="18"
+           FontAttributes="Bold"
+           TextColor="#2C3E50"
+           VerticalOptions="Center" />
 
+                <Button Grid.Column="1"
+            Text="+ Nueva cita"
+            Clicked="OnNewAppointmentClicked"
+            BackgroundColor="#008FB8"
+            TextColor="White"
+            FontSize="13"
+            FontAttributes="Bold"
+            CornerRadius="12"
+            Padding="14,8"
+            VerticalOptions="Center" />
+            </Grid>
+            
             <!-- Lista de citas del paciente -->
             <CollectionView ItemsSource="{Binding FilteredAppointments}"
                             SelectionMode="None"

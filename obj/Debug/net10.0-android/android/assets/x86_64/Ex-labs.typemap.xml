@@ -1,4 +1,4 @@
-<api type="debug" assembly-name="Ex-labs" mvid="90e148faa3e247849481c1c971664739">
+<api type="debug" assembly-name="Ex-labs" mvid="289ec5a56d4f491180fd794c9f0897bb">
   <java-to-managed>
     <entry java-name="crc647545773032bce90a/MainActivity" managed-name="Ex_labs.MainActivity, Ex-labs" managed-type-token-id="33554442" />
     <entry java-name="crc647545773032bce90a/MainApplication" managed-name="Ex_labs.MainApplication, Ex-labs" managed-type-token-id="33554443" />
