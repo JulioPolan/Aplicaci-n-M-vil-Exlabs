@@ -3,16 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\patient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\patient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\doctorspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\doctorspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\doctorspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\doctorspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\patientappointmentmodal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patientappointmentmodal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\models\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:models\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\models\\patientrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:models\\patientrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\patientappointmentmodal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patientappointmentmodal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\patientappointmentmodal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\patientappointmentmodal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\appointmentsmodal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\appointmentsmodal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -25,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|solutionrelative:views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B6290A6A-FA9D-4361-88A3-A1CB4858A11E}|Ex-labs.csproj|c:\\users\\mahat\\downloads\\exlabmovil\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -53,11 +81,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 15,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\App.xaml.cs",
               "RelativeDocumentMoniker": "App.xaml.cs",
@@ -67,7 +95,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T17:52:21.983Z",
               "IsPinned": true,
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -101,12 +128,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "DoctorsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\DoctorsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\DoctorsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\DoctorsPage.xaml.cs",
+              "RelativeToolTip": "Views\\DoctorsPage.xaml.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAuwBYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:49:16.916Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppointmentsModal.xaml",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\AppointmentsModal.xaml",
+              "RelativeDocumentMoniker": "Views\\AppointmentsModal.xaml",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\AppointmentsModal.xaml",
+              "RelativeToolTip": "Views\\AppointmentsModal.xaml",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T21:03:55.135Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "PatientAppointmentModal.xaml.cs",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\PatientAppointmentModal.xaml.cs",
               "RelativeDocumentMoniker": "Views\\PatientAppointmentModal.xaml.cs",
               "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\PatientAppointmentModal.xaml.cs",
               "RelativeToolTip": "Views\\PatientAppointmentModal.xaml.cs",
-              "ViewState": "AgIAAAoBAAAAAAAAAAAiwBgBAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAuwB0BAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T20:06:30.535Z",
               "EditorCaption": "",
@@ -114,7 +169,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "UserRecord.cs",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\UserRecord.cs",
               "RelativeDocumentMoniker": "Models\\UserRecord.cs",
@@ -123,18 +178,101 @@
               "ViewState": "AgIAAA8AAAAAAAAAAAAowB4AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T19:54:46.496Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAuwIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T19:33:01.495Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\DoctorsPage.xaml",
+              "RelativeDocumentMoniker": "Views\\DoctorsPage.xaml",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\DoctorsPage.xaml",
+              "RelativeToolTip": "Views\\DoctorsPage.xaml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAuwKsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T16:43:57.727Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Patient.xaml",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\Patient.xaml",
+              "RelativeDocumentMoniker": "Views\\Patient.xaml",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\Patient.xaml",
+              "RelativeToolTip": "Views\\Patient.xaml",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAuwLoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T17:02:26.481Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Patient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\Patient.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Patient.xaml.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\Patient.xaml.cs",
+              "RelativeToolTip": "Views\\Patient.xaml.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAuwFEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T17:03:10.791Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PatientAppointmentModal.xaml",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\PatientAppointmentModal.xaml",
+              "RelativeDocumentMoniker": "Views\\PatientAppointmentModal.xaml",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\PatientAppointmentModal.xaml",
+              "RelativeToolTip": "Views\\PatientAppointmentModal.xaml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T17:00:46.128Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Entry.cs",
+              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\Entry.cs",
+              "RelativeDocumentMoniker": "Models\\Entry.cs",
+              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\Entry.cs",
+              "RelativeToolTip": "Models\\Entry.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA2wC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T17:17:14.212Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "PatientRecord.cs",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\PatientRecord.cs",
               "RelativeDocumentMoniker": "Models\\PatientRecord.cs",
               "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Models\\PatientRecord.cs",
               "RelativeToolTip": "Models\\PatientRecord.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T19:48:57.216Z",
               "EditorCaption": "",
@@ -142,7 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 13,
               "Title": "AppShell.xaml",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\AppShell.xaml",
               "RelativeDocumentMoniker": "AppShell.xaml",
@@ -151,32 +289,17 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-04T19:43:55.954Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "LoginPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\LoginPage.xaml.cs",
-              "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml.cs",
-              "RelativeToolTip": "Views\\LoginPage.xaml.cs",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAuwIoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T19:33:01.495Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "LoginPage.xaml",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml",
               "RelativeDocumentMoniker": "Views\\LoginPage.xaml",
               "ToolTip": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Views\\LoginPage.xaml",
               "RelativeToolTip": "Views\\LoginPage.xaml",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAuwHUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAuwHYAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-04T19:32:48.027Z",
               "EditorCaption": "",
@@ -184,7 +307,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
               "Title": "MainActivity.cs",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Platforms\\Android\\MainActivity.cs",
               "RelativeDocumentMoniker": "Platforms\\Android\\MainActivity.cs",
@@ -193,12 +316,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T18:38:04.785Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "MainApplication.cs",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\Platforms\\Android\\MainApplication.cs",
               "RelativeDocumentMoniker": "Platforms\\Android\\MainApplication.cs",
@@ -207,12 +329,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T18:40:00.498Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\mahat\\Downloads\\Exlabmovil\\App.xaml",
               "RelativeDocumentMoniker": "App.xaml",
@@ -221,12 +342,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-26T17:52:21.994Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 17,
               "Title": "global.json",
               "DocumentMoniker": "C:\\Users\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\global.json",
               "RelativeDocumentMoniker": "..\\..\\..\\UTS2026\\Documents\\Rene\\Aplicaci-n-M-vil-Exlabs\\global.json",

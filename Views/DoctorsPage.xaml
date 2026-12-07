@@ -53,6 +53,26 @@
                 </Border>
             </Grid>
 
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                <Label Grid.Column="0"
+                       Text="Agenda de hoy"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="#2C3E50"
+                       VerticalOptions="Center" />
+
+                <Button Grid.Column="1"
+                        Text="Cerrar sesión"
+                        Clicked="OnLogoutClicked"
+                        BackgroundColor="#FDECEA"
+                        TextColor="#C0392B"
+                        FontSize="13"
+                        FontAttributes="Bold"
+                        CornerRadius="12"
+                        Padding="14,8"
+                        VerticalOptions="Center" />
+            </Grid>
+
             <Border Padding="14,4"
                     BackgroundColor="White"
                     Stroke="#DCE7EF"
@@ -82,31 +102,9 @@
                 </Grid>
             </Border>
 
-            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
-                <Label Grid.Column="0"
-                       Text="Agenda de hoy"
-                       FontSize="18"
-                       FontAttributes="Bold"
-                       TextColor="#2C3E50"
-                       VerticalOptions="Center" />
-
-                <Button Grid.Column="1"
-                        Text="+ Nueva Entrada"
-                        Clicked="OnCreateEntryClicked"
-                        BackgroundColor="#008FB8"
-                        TextColor="White"
-                        FontSize="13"
-                        FontAttributes="Bold"
-                        CornerRadius="12"
-                        Padding="14,8"
-                        VerticalOptions="Center" />
-            </Grid>
-
-            
-            
             <CollectionView ItemsSource="{Binding FilteredAppointments}"
                             SelectionMode="None"
-                            EmptyView="No se encontraron citas con esos criterios">
+                            EmptyView="No tienes citas asignadas en este momento">
                 <CollectionView.ItemsLayout>
                     <LinearItemsLayout Orientation="Vertical" ItemSpacing="14" />
                 </CollectionView.ItemsLayout>

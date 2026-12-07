@@ -11,26 +11,46 @@
         "dependencies": {
           "Microsoft.Extensions.Logging.Debug": "10.0.0",
           "Microsoft.Maui.Controls.Compatibility": "10.0.130",
+          "Supabase": "8.15.0",
+          "Supabase.Extensions.DependencyInjection": "8.15.0",
           "Microsoft.Maui.Controls.HotReload.Forms": "18.0.0.0",
           "Microsoft.VisualStudio.DesignTools.MobileTapContracts": "18.0.0.0",
           "Microsoft.VisualStudio.DesignTools.TapContract": "18.0.0.0",
           "Microsoft.VisualStudio.DesignTools.XamlTapContract": "18.0.0.0",
           "Microsoft.Web.WebView2.Core.Projection": "1.0.4314.35",
-          "runtimepack.Microsoft.Windows.SDK.NET.Ref": "10.0.19041.57"
+          "runtimepack.Microsoft.Windows.SDK.NET.Ref": "10.0.19041.87"
         },
         "runtime": {
           "Ex-labs.dll": {}
         }
       },
-      "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.57": {
+      "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.87": {
         "runtime": {
           "Microsoft.Windows.SDK.NET.dll": {
             "assemblyVersion": "10.0.19041.38",
-            "fileVersion": "10.0.19041.55"
+            "fileVersion": "10.0.19041.86"
           },
           "WinRT.Runtime.dll": {
-            "assemblyVersion": "2.2.0.0",
-            "fileVersion": "2.2.0.48161"
+            "assemblyVersion": "2.3.1.0",
+            "fileVersion": "2.3.1.54291"
+          }
+        }
+      },
+      "BirdMessenger/4.0.0": {
+        "runtime": {
+          "lib/net10.0/BirdMessenger.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0",
+            "localPath": "BirdMessenger.dll"
+          }
+        }
+      },
+      "Microsoft.Bcl.TimeProvider/8.0.1": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Bcl.TimeProvider.dll": {
+            "assemblyVersion": "8.0.0.1",
+            "fileVersion": "8.0.123.58001",
+            "localPath": "Microsoft.Bcl.TimeProvider.dll"
           }
         }
       },
@@ -42,7 +62,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Configuration.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
           }
         }
       },
@@ -53,38 +74,68 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
           }
         }
       },
       "Microsoft.Extensions.DependencyInjection/10.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
           }
         }
       },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.0": {
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.8": {
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "10.0.0",
+          "Microsoft.Extensions.Diagnostics.Abstractions": "10.0.0",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Diagnostics.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610",
+            "localPath": "Microsoft.Extensions.Diagnostics.dll"
           }
         }
       },
       "Microsoft.Extensions.Diagnostics.Abstractions/10.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8",
           "Microsoft.Extensions.Options": "10.0.0"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Diagnostics.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Diagnostics.Abstractions.dll"
           }
         }
       },
@@ -95,71 +146,110 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.FileProviders.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.FileProviders.Abstractions.dll"
           }
         }
       },
       "Microsoft.Extensions.Hosting.Abstractions/10.0.0": {
         "dependencies": {
           "Microsoft.Extensions.Configuration.Abstractions": "10.0.0",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8",
           "Microsoft.Extensions.Diagnostics.Abstractions": "10.0.0",
           "Microsoft.Extensions.FileProviders.Abstractions": "10.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.0"
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Hosting.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Hosting.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Http/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8",
+          "Microsoft.Extensions.Diagnostics": "8.0.1",
+          "Microsoft.Extensions.Logging": "10.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8",
+          "Microsoft.Extensions.Options": "10.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Http.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610",
+            "localPath": "Microsoft.Extensions.Http.dll"
           }
         }
       },
       "Microsoft.Extensions.Logging/10.0.0": {
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection": "10.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8",
           "Microsoft.Extensions.Options": "10.0.0"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Logging.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Logging.dll"
           }
         }
       },
-      "Microsoft.Extensions.Logging.Abstractions/10.0.0": {
+      "Microsoft.Extensions.Logging.Abstractions/10.0.8": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
           }
         }
       },
       "Microsoft.Extensions.Logging.Debug/10.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8",
           "Microsoft.Extensions.Logging": "10.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.0"
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Logging.Debug.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Logging.Debug.dll"
           }
         }
       },
       "Microsoft.Extensions.Options/10.0.0": {
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8",
           "Microsoft.Extensions.Primitives": "10.0.0"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Options.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Options.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "10.0.0",
+          "Microsoft.Extensions.Configuration.Binder": "8.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.8",
+          "Microsoft.Extensions.Options": "10.0.0",
+          "Microsoft.Extensions.Primitives": "10.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103",
+            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
           }
         }
       },
@@ -167,7 +257,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Primitives.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Primitives.dll"
           }
         }
       },
@@ -178,12 +269,59 @@
         "runtime": {
           "lib/net6.0-windows10.0.19041.0/Microsoft.Graphics.Canvas.Interop.dll": {
             "assemblyVersion": "1.4.0.0",
-            "fileVersion": "1.4.0.0"
+            "fileVersion": "1.4.0.0",
+            "localPath": "Microsoft.Graphics.Canvas.Interop.dll"
           }
         },
         "native": {
           "runtimes/win-x64/native/Microsoft.Graphics.Canvas.dll": {
-            "fileVersion": "1.4.0.0"
+            "fileVersion": "1.4.0.0",
+            "localPath": "Microsoft.Graphics.Canvas.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Abstractions/7.7.3": {
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "7.7.3.0",
+            "fileVersion": "7.7.3.26195",
+            "localPath": "Microsoft.IdentityModel.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.JsonWebTokens/7.7.3": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Tokens": "7.7.3"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll": {
+            "assemblyVersion": "7.7.3.0",
+            "fileVersion": "7.7.3.26195",
+            "localPath": "Microsoft.IdentityModel.JsonWebTokens.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Logging/7.7.3": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Abstractions": "7.7.3"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Logging.dll": {
+            "assemblyVersion": "7.7.3.0",
+            "fileVersion": "7.7.3.26195",
+            "localPath": "Microsoft.IdentityModel.Logging.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Tokens/7.7.3": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Logging": "7.7.3"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Tokens.dll": {
+            "assemblyVersion": "7.7.3.0",
+            "fileVersion": "7.7.3.26195",
+            "localPath": "Microsoft.IdentityModel.Tokens.dll"
           }
         }
       },
@@ -191,21 +329,23 @@
         "runtime": {
           "lib/net6.0/Microsoft.IO.RecyclableMemoryStream.dll": {
             "assemblyVersion": "3.0.1.0",
-            "fileVersion": "3.0.1.0"
+            "fileVersion": "3.0.1.0",
+            "localPath": "Microsoft.IO.RecyclableMemoryStream.dll"
           }
         }
       },
       "Microsoft.Maui.Controls.Compatibility/10.0.130": {
         "dependencies": {
           "Microsoft.Extensions.Configuration": "10.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8",
           "Microsoft.Maui.Controls.Core": "10.0.130",
           "Microsoft.Maui.Controls.Xaml": "10.0.130"
         },
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Controls.Compatibility.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.1.3026.55407"
+            "fileVersion": "10.1.3026.55407",
+            "localPath": "Microsoft.Maui.Controls.Compatibility.dll"
           }
         }
       },
@@ -214,117 +354,152 @@
           "Microsoft.Extensions.Configuration": "10.0.0",
           "Microsoft.Extensions.DependencyInjection": "10.0.0",
           "Microsoft.Extensions.Logging": "10.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8",
           "Microsoft.Maui.Core": "10.0.130"
         },
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Controls.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.1.3026.55407"
+            "fileVersion": "10.1.3026.55407",
+            "localPath": "Microsoft.Maui.Controls.dll"
           }
         },
         "resources": {
           "lib/net10.0-windows10.0.19041/ar/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ar"
+            "locale": "ar",
+            "localPath": "ar/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ca/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ca"
+            "locale": "ca",
+            "localPath": "ca/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/cs/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "cs"
+            "locale": "cs",
+            "localPath": "cs/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/da/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "da"
+            "locale": "da",
+            "localPath": "da/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/de/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "de"
+            "locale": "de",
+            "localPath": "de/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/el/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "el"
+            "locale": "el",
+            "localPath": "el/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/es/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "es"
+            "locale": "es",
+            "localPath": "es/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/fi/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "fi"
+            "locale": "fi",
+            "localPath": "fi/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/fr/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "fr"
+            "locale": "fr",
+            "localPath": "fr/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/he/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "he"
+            "locale": "he",
+            "localPath": "he/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/hi/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "hi"
+            "locale": "hi",
+            "localPath": "hi/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/hr/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "hr"
+            "locale": "hr",
+            "localPath": "hr/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/hu/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "hu"
+            "locale": "hu",
+            "localPath": "hu/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/id/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "id"
+            "locale": "id",
+            "localPath": "id/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/it/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "it"
+            "locale": "it",
+            "localPath": "it/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ja/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ja"
+            "locale": "ja",
+            "localPath": "ja/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ko/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ko"
+            "locale": "ko",
+            "localPath": "ko/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ms/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ms"
+            "locale": "ms",
+            "localPath": "ms/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/nb/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "nb"
+            "locale": "nb",
+            "localPath": "nb/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/nl/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "nl"
+            "locale": "nl",
+            "localPath": "nl/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/pl/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "pl"
+            "locale": "pl",
+            "localPath": "pl/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/pt-BR/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "pt-BR"
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/pt/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "pt"
+            "locale": "pt",
+            "localPath": "pt/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ro/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ro"
+            "locale": "ro",
+            "localPath": "ro/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ru/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ru"
+            "locale": "ru",
+            "localPath": "ru/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/sk/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "sk"
+            "locale": "sk",
+            "localPath": "sk/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/sv/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "sv"
+            "locale": "sv",
+            "localPath": "sv/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/th/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "th"
+            "locale": "th",
+            "localPath": "th/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/tr/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "tr"
+            "locale": "tr",
+            "localPath": "tr/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/uk/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "uk"
+            "locale": "uk",
+            "localPath": "uk/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/vi/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "vi"
+            "locale": "vi",
+            "localPath": "vi/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/zh-HK/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "zh-HK"
+            "locale": "zh-HK",
+            "localPath": "zh-HK/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/zh-Hans/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "zh-Hans"
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/zh-Hant/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "zh-Hant"
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.Maui.Controls.resources.dll"
           }
         }
       },
@@ -337,7 +512,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Controls.Xaml.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.1.3026.55407"
+            "fileVersion": "10.1.3026.55407",
+            "localPath": "Microsoft.Maui.Controls.Xaml.dll"
           }
         }
       },
@@ -347,7 +523,7 @@
           "Microsoft.Extensions.DependencyInjection": "10.0.0",
           "Microsoft.Extensions.Hosting.Abstractions": "10.0.0",
           "Microsoft.Extensions.Logging": "10.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8",
           "Microsoft.Graphics.Win2D": "1.4.0",
           "Microsoft.Maui.Essentials": "10.0.130",
           "Microsoft.Maui.Graphics": "10.0.130",
@@ -358,7 +534,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.1.3026.55407"
+            "fileVersion": "10.1.3026.55407",
+            "localPath": "Microsoft.Maui.dll"
           }
         }
       },
@@ -371,7 +548,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Essentials.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.1.3026.55407"
+            "fileVersion": "10.1.3026.55407",
+            "localPath": "Microsoft.Maui.Essentials.dll"
           }
         }
       },
@@ -384,7 +562,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Graphics.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.1.3026.55407"
+            "fileVersion": "10.1.3026.55407",
+            "localPath": "Microsoft.Maui.Graphics.dll"
           }
         }
       },
@@ -397,14 +576,16 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Graphics.Win2D.WinUI.Desktop.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.1.3026.55407"
+            "fileVersion": "10.1.3026.55407",
+            "localPath": "Microsoft.Maui.Graphics.Win2D.WinUI.Desktop.dll"
           }
         }
       },
       "Microsoft.Web.WebView2/1.0.4314.35": {
         "native": {
           "runtimes/win-x64/native/WebView2Loader.dll": {
-            "fileVersion": "1.0.4314.35"
+            "fileVersion": "1.0.4314.35",
+            "localPath": "WebView2Loader.dll"
           }
         }
       },
@@ -425,27 +606,33 @@
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Graphics.Imaging.Projection.dll": {
             "assemblyVersion": "1.8.75.33416",
-            "fileVersion": "1.8.75.33416"
+            "fileVersion": "1.8.75.33416",
+            "localPath": "Microsoft.Graphics.Imaging.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.ContentSafety.Projection.dll": {
             "assemblyVersion": "1.8.75.33416",
-            "fileVersion": "1.8.75.33416"
+            "fileVersion": "1.8.75.33416",
+            "localPath": "Microsoft.Windows.AI.ContentSafety.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Foundation.Projection.dll": {
             "assemblyVersion": "1.8.75.33416",
-            "fileVersion": "1.8.75.33416"
+            "fileVersion": "1.8.75.33416",
+            "localPath": "Microsoft.Windows.AI.Foundation.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Imaging.Projection.dll": {
             "assemblyVersion": "1.8.75.33416",
-            "fileVersion": "1.8.75.33416"
+            "fileVersion": "1.8.75.33416",
+            "localPath": "Microsoft.Windows.AI.Imaging.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Projection.dll": {
             "assemblyVersion": "1.8.75.33416",
-            "fileVersion": "1.8.75.33416"
+            "fileVersion": "1.8.75.33416",
+            "localPath": "Microsoft.Windows.AI.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Text.Projection.dll": {
             "assemblyVersion": "1.8.75.33416",
-            "fileVersion": "1.8.75.33416"
+            "fileVersion": "1.8.75.33416",
+            "localPath": "Microsoft.Windows.AI.Text.Projection.dll"
           }
         }
       },
@@ -456,87 +643,108 @@
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Security.Authentication.OAuth.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Security.Authentication.OAuth.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AppLifecycle.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.AppLifecycle.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AppNotifications.Builder.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.AppNotifications.Builder.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AppNotifications.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.AppNotifications.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.ApplicationModel.Background.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.Background.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.ApplicationModel.DynamicDependency.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.DynamicDependency.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.ApplicationModel.Resources.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.Resources.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.ApplicationModel.WindowsAppRuntime.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.WindowsAppRuntime.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.BadgeNotifications.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.BadgeNotifications.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Foundation.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Foundation.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Management.Deployment.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Management.Deployment.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Media.Capture.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Media.Capture.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.PushNotifications.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.PushNotifications.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Security.AccessControl.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Security.AccessControl.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Storage.Pickers.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Storage.Pickers.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Storage.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Storage.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.System.Power.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.System.Power.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.System.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.System.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.WindowsAppRuntime.Bootstrap.Net.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.WindowsAppRuntime.Bootstrap.Net.dll"
           }
         },
         "native": {
           "runtimes/win-x64/native/Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll": {
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll"
           },
           "runtimes/win-x64/native/Microsoft.WindowsAppRuntime.Bootstrap.dll": {
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.WindowsAppRuntime.Bootstrap.dll"
           }
         }
       },
@@ -544,7 +752,8 @@
         "runtime": {
           "lib/net6.0-windows10.0.18362.0/Microsoft.InteractiveExperiences.Projection.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.27108.1050"
+            "fileVersion": "10.0.27108.1050",
+            "localPath": "Microsoft.InteractiveExperiences.Projection.dll"
           }
         }
       },
@@ -556,11 +765,13 @@
         "runtime": {
           "lib/net8.0-windows10.0.17763.0/Microsoft.ML.OnnxRuntime.dll": {
             "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "Microsoft.ML.OnnxRuntime.dll"
           },
           "lib/net8.0-windows10.0.17763.0/Microsoft.Windows.AI.MachineLearning.Projection.dll": {
             "assemblyVersion": "1.8.2197.41946",
-            "fileVersion": "1.8.2197.41946"
+            "fileVersion": "1.8.2197.41946",
+            "localPath": "Microsoft.Windows.AI.MachineLearning.Projection.dll"
           }
         }
       },
@@ -568,7 +779,8 @@
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Widgets.Projection.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
+            "fileVersion": "1.0.0.0",
+            "localPath": "Microsoft.Windows.Widgets.Projection.dll"
           }
         }
       },
@@ -581,7 +793,139 @@
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.WinUI.dll": {
             "assemblyVersion": "3.0.0.0",
-            "fileVersion": "3.0.0.2605"
+            "fileVersion": "3.0.0.2605",
+            "localPath": "Microsoft.WinUI.dll"
+          }
+        }
+      },
+      "MimeMapping/4.0.0": {
+        "runtime": {
+          "lib/netstandard2.0/MimeMapping.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0",
+            "localPath": "MimeMapping.dll"
+          }
+        }
+      },
+      "Supabase/8.15.0": {
+        "dependencies": {
+          "Supabase.Core": "8.15.0",
+          "Supabase.Functions": "8.15.0",
+          "Supabase.Gotrue": "8.15.0",
+          "Supabase.Postgrest": "8.15.0",
+          "Supabase.Realtime": "8.15.0",
+          "Supabase.Storage": "8.15.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Supabase.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.0",
+            "localPath": "Supabase.dll"
+          }
+        }
+      },
+      "Supabase.Core/8.15.0": {
+        "dependencies": {
+          "Microsoft.Bcl.TimeProvider": "8.0.1",
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Supabase.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0",
+            "localPath": "Supabase.Core.dll"
+          }
+        }
+      },
+      "Supabase.Extensions.DependencyInjection/8.15.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "10.0.0",
+          "Microsoft.Extensions.Http": "8.0.1",
+          "Supabase": "8.15.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Supabase.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.0",
+            "localPath": "Supabase.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Supabase.Functions/8.15.0": {
+        "dependencies": {
+          "Supabase.Core": "8.15.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Supabase.Functions.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.0",
+            "localPath": "Supabase.Functions.dll"
+          }
+        }
+      },
+      "Supabase.Gotrue/8.15.0": {
+        "dependencies": {
+          "Supabase.Core": "8.15.0",
+          "System.IdentityModel.Tokens.Jwt": "7.7.3"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Supabase.Gotrue.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.0",
+            "localPath": "Supabase.Gotrue.dll"
+          }
+        }
+      },
+      "Supabase.Postgrest/8.15.0": {
+        "dependencies": {
+          "Supabase.Core": "8.15.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Supabase.Postgrest.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.0",
+            "localPath": "Supabase.Postgrest.dll"
+          }
+        }
+      },
+      "Supabase.Realtime/8.15.0": {
+        "dependencies": {
+          "Supabase.Core": "8.15.0",
+          "Supabase.Postgrest": "8.15.0",
+          "Websocket.Client": "5.5.1"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Supabase.Realtime.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.0",
+            "localPath": "Supabase.Realtime.dll"
+          }
+        }
+      },
+      "Supabase.Storage/8.15.0": {
+        "dependencies": {
+          "BirdMessenger": "4.0.0",
+          "MimeMapping": "4.0.0",
+          "Supabase.Core": "8.15.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Supabase.Storage.dll": {
+            "assemblyVersion": "8.15.0.0",
+            "fileVersion": "8.15.0.0",
+            "localPath": "Supabase.Storage.dll"
+          }
+        }
+      },
+      "System.IdentityModel.Tokens.Jwt/7.7.3": {
+        "dependencies": {
+          "Microsoft.IdentityModel.JsonWebTokens": "7.7.3",
+          "Microsoft.IdentityModel.Tokens": "7.7.3"
+        },
+        "runtime": {
+          "lib/net8.0/System.IdentityModel.Tokens.Jwt.dll": {
+            "assemblyVersion": "7.7.3.0",
+            "fileVersion": "7.7.3.26195",
+            "localPath": "System.IdentityModel.Tokens.Jwt.dll"
           }
         }
       },
@@ -589,7 +933,31 @@
         "runtime": {
           "lib/net9.0/System.Numerics.Tensors.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.24.52809"
+            "fileVersion": "9.0.24.52809",
+            "localPath": "System.Numerics.Tensors.dll"
+          }
+        }
+      },
+      "System.Reactive/6.1.0": {
+        "runtime": {
+          "lib/net6.0-windows10.0.19041/System.Reactive.dll": {
+            "assemblyVersion": "6.1.0.0",
+            "fileVersion": "6.1.0.62682",
+            "localPath": "System.Reactive.dll"
+          }
+        }
+      },
+      "Websocket.Client/5.5.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.8",
+          "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
+          "System.Reactive": "6.1.0"
+        },
+        "runtime": {
+          "lib/net10.0/Websocket.Client.dll": {
+            "assemblyVersion": "5.5.1.0",
+            "fileVersion": "5.5.1.0",
+            "localPath": "Websocket.Client.dll"
           }
         }
       },
@@ -597,7 +965,7 @@
         "runtime": {
           "Microsoft.Maui.Controls.HotReload.Forms.dll": {
             "assemblyVersion": "18.0.0.0",
-            "fileVersion": "18.10.1081.63150"
+            "fileVersion": "18.12.1583.41442"
           }
         }
       },
@@ -605,7 +973,7 @@
         "runtime": {
           "Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll": {
             "assemblyVersion": "18.0.0.0",
-            "fileVersion": "18.10.1081.63150"
+            "fileVersion": "18.12.1583.41442"
           }
         }
       },
@@ -613,7 +981,7 @@
         "runtime": {
           "Microsoft.VisualStudio.DesignTools.TapContract.dll": {
             "assemblyVersion": "18.0.0.0",
-            "fileVersion": "18.10.1081.63150"
+            "fileVersion": "18.12.1583.41442"
           }
         }
       },
@@ -621,7 +989,7 @@
         "runtime": {
           "Microsoft.VisualStudio.DesignTools.XamlTapContract.dll": {
             "assemblyVersion": "18.0.0.0",
-            "fileVersion": "18.10.1081.63150"
+            "fileVersion": "18.12.1583.41442"
           }
         }
       },
@@ -641,10 +1009,24 @@
       "serviceable": false,
       "sha512": ""
     },
-    "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.57": {
+    "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.87": {
       "type": "runtimepack",
       "serviceable": false,
       "sha512": ""
+    },
+    "BirdMessenger/4.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-K92hTkTn8fkZOjoMi0j0ZhxJ/Ey8ra5nSxuwEc3gZJzT8gdRh6JSSUS6CV4+fyNcjdw1M37/nckubzyMvudvJw==",
+      "path": "birdmessenger/4.0.0",
+      "hashPath": "birdmessenger.4.0.0.nupkg.sha512"
+    },
+    "Microsoft.Bcl.TimeProvider/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-C7kWHJnMRY7EvJev2S8+yJHZ1y7A4ZlLbA4NE+O23BDIAN5mHeqND1m+SKv1ChRS5YlCDW7yAMUe7lttRsJaAA==",
+      "path": "microsoft.bcl.timeprovider/8.0.1",
+      "hashPath": "microsoft.bcl.timeprovider.8.0.1.nupkg.sha512"
     },
     "Microsoft.Extensions.Configuration/10.0.0": {
       "type": "package",
@@ -660,6 +1042,13 @@
       "path": "microsoft.extensions.configuration.abstractions/10.0.0",
       "hashPath": "microsoft.extensions.configuration.abstractions.10.0.0.nupkg.sha512"
     },
+    "Microsoft.Extensions.Configuration.Binder/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mBMoXLsr5s1y2zOHWmKsE9veDcx8h1x/c3rz4baEdQKTeDcmQAPNbB54Pi/lhFO3K431eEq6PFbMgLaa6PHFfA==",
+      "path": "microsoft.extensions.configuration.binder/8.0.0",
+      "hashPath": "microsoft.extensions.configuration.binder.8.0.0.nupkg.sha512"
+    },
     "Microsoft.Extensions.DependencyInjection/10.0.0": {
       "type": "package",
       "serviceable": true,
@@ -667,12 +1056,19 @@
       "path": "microsoft.extensions.dependencyinjection/10.0.0",
       "hashPath": "microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.0": {
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.8": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-L3AdmZ1WOK4XXT5YFPEwyt0ep6l8lGIPs7F5OOBZc77Zqeo01Of7XXICy47628sdVl0v/owxYJTe86DTgFwKCA==",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.0",
-      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+      "sha512": "sha512-21nbDV60SRPWGIivsyl6lqBeEJNG1sginhhfWgRrr3Ais7aQ12To25OAHQxgoiJkjqy1aQ6RxpZBGYuTi7Ge6A==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.8",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.8.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Diagnostics/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-doVPCUUCY7c6LhBsEfiy3W1bvS7Mi6LkfQMS8nlC22jZWNxBv8VO8bdfeyvpYFst6Kxqk7HBC6lytmEoBssvSQ==",
+      "path": "microsoft.extensions.diagnostics/8.0.1",
+      "hashPath": "microsoft.extensions.diagnostics.8.0.1.nupkg.sha512"
     },
     "Microsoft.Extensions.Diagnostics.Abstractions/10.0.0": {
       "type": "package",
@@ -695,6 +1091,13 @@
       "path": "microsoft.extensions.hosting.abstractions/10.0.0",
       "hashPath": "microsoft.extensions.hosting.abstractions.10.0.0.nupkg.sha512"
     },
+    "Microsoft.Extensions.Http/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kDYeKJUzh0qeg/AI+nSr3ffthmXYQTEb0nS9qRC7YhSbbuN4M4NPbaB77AJwtkTnCV9XZ7qYj3dkZaNcyl73EA==",
+      "path": "microsoft.extensions.http/8.0.1",
+      "hashPath": "microsoft.extensions.http.8.0.1.nupkg.sha512"
+    },
     "Microsoft.Extensions.Logging/10.0.0": {
       "type": "package",
       "serviceable": true,
@@ -702,12 +1105,12 @@
       "path": "microsoft.extensions.logging/10.0.0",
       "hashPath": "microsoft.extensions.logging.10.0.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.Logging.Abstractions/10.0.0": {
+    "Microsoft.Extensions.Logging.Abstractions/10.0.8": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-FU/IfjDfwaMuKr414SSQNTIti/69bHEMb+QKrskRb26oVqpx3lNFXMjs/RC9ZUuhBhcwDM2BwOgoMw+PZ+beqQ==",
-      "path": "microsoft.extensions.logging.abstractions/10.0.0",
-      "hashPath": "microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512"
+      "sha512": "sha512-fdVadZmsC8jRP0KvKy8mO8f6GV/HyBvElfcSxEhd+5FM5boAw/01iSaCto5G3G37ApJira4A3pNaVvBv8cUiLQ==",
+      "path": "microsoft.extensions.logging.abstractions/10.0.8",
+      "hashPath": "microsoft.extensions.logging.abstractions.10.0.8.nupkg.sha512"
     },
     "Microsoft.Extensions.Logging.Debug/10.0.0": {
       "type": "package",
@@ -723,6 +1126,13 @@
       "path": "microsoft.extensions.options/10.0.0",
       "hashPath": "microsoft.extensions.options.10.0.0.nupkg.sha512"
     },
+    "Microsoft.Extensions.Options.ConfigurationExtensions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0f4DMRqEd50zQh+UyJc+/HiBsZ3vhAQALgdkcQEalSH1L2isdC7Yj54M3cyo5e+BeO5fcBQ7Dxly8XiBBcvRgw==",
+      "path": "microsoft.extensions.options.configurationextensions/8.0.0",
+      "hashPath": "microsoft.extensions.options.configurationextensions.8.0.0.nupkg.sha512"
+    },
     "Microsoft.Extensions.Primitives/10.0.0": {
       "type": "package",
       "serviceable": true,
@@ -736,6 +1146,34 @@
       "sha512": "sha512-/04yyf3xEOxeBK+SXxGB6OYLjXBVuujcLQF04mREcRcBT59IMI+oDbXOZZG2c/mJL8kKFC8r3wqz6MyA6IP3oA==",
       "path": "microsoft.graphics.win2d/1.4.0",
       "hashPath": "microsoft.graphics.win2d.1.4.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Abstractions/7.7.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-48quPTCzrglBlNSh5XFeA4Cyd5qm8IY1uqYx9+/0NNGVAv7U19aWieJxgTvmCiUr5il3F1851wDNGWiaUOktVw==",
+      "path": "microsoft.identitymodel.abstractions/7.7.3",
+      "hashPath": "microsoft.identitymodel.abstractions.7.7.3.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.JsonWebTokens/7.7.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-URCySdj7XJVVFvKI7XrfMe60pw14kx9HhSw8thBPZvVS2t7q2qosvib2zGjXRdu+xOg33RCdGHoRG7NzbGNPDg==",
+      "path": "microsoft.identitymodel.jsonwebtokens/7.7.3",
+      "hashPath": "microsoft.identitymodel.jsonwebtokens.7.7.3.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Logging/7.7.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QCNNrmwqa+fe9GVipM2aSFkS/zeLPXd6G3HahyLv/8477aK6hxm4uxEbS8lgUJVRZE3vwrW/iKxeDYNh99TNDQ==",
+      "path": "microsoft.identitymodel.logging/7.7.3",
+      "hashPath": "microsoft.identitymodel.logging.7.7.3.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Tokens/7.7.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-h8hxpd6MgZbrxcORtinVQ8rvjAw75G9vzucVFm6CI+JBXS2kUer8X7LclYaBS12/DEkHtJiG6pc1v8ybSr9BAg==",
+      "path": "microsoft.identitymodel.tokens/7.7.3",
+      "hashPath": "microsoft.identitymodel.tokens.7.7.3.nupkg.sha512"
     },
     "Microsoft.IO.RecyclableMemoryStream/3.0.1": {
       "type": "package",
@@ -849,12 +1287,96 @@
       "path": "microsoft.windowsappsdk.winui/1.8.260528001",
       "hashPath": "microsoft.windowsappsdk.winui.1.8.260528001.nupkg.sha512"
     },
+    "MimeMapping/4.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5WK3+mjdCeCKg3znVr+sm/sikVnya7UOHWxt4vJeW+Tbp2GgdLiBLRFBJ91oDyL/NcDVd1sEelQ7ixIN68s33g==",
+      "path": "mimemapping/4.0.0",
+      "hashPath": "mimemapping.4.0.0.nupkg.sha512"
+    },
+    "Supabase/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7Xf3UYoecnUVpWSuYuUMA3MdIrkC+sE/Is8NEdQJJH4BVOxG9/PpvR27RXEFmwJ+gzEErozdndvWLLlazbKNSQ==",
+      "path": "supabase/8.15.0",
+      "hashPath": "supabase.8.15.0.nupkg.sha512"
+    },
+    "Supabase.Core/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EzifSHp8xfRWNGEEOufmTITROpcuST0S9PGqniI4+hUWjY6F0LyfOhURtOumABspxp86LIPJkuAgjcC0avuNJA==",
+      "path": "supabase.core/8.15.0",
+      "hashPath": "supabase.core.8.15.0.nupkg.sha512"
+    },
+    "Supabase.Extensions.DependencyInjection/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2XfTwXRDFXHAkQA4OvjnmYdq8QoNZPO0ZBilEleZ9Yosm6dYYqzpHhD4F72ou/LUP33WJzz5R80DppMl0qbRLw==",
+      "path": "supabase.extensions.dependencyinjection/8.15.0",
+      "hashPath": "supabase.extensions.dependencyinjection.8.15.0.nupkg.sha512"
+    },
+    "Supabase.Functions/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PHekJYjMDn8K+wXryg5APbGmP11byF13BkJQpD2pelre5ZAQNCLA6LtJN2GknLRQUt6tZo2YEhQxYaZkGb60tg==",
+      "path": "supabase.functions/8.15.0",
+      "hashPath": "supabase.functions.8.15.0.nupkg.sha512"
+    },
+    "Supabase.Gotrue/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Gu3rmYFDN5z8m8bcMYwUZKOPUBxN/dRhV+nHvVR1bGLW7DysjU7P8sQs5QgWZ6qYMl9wrN1iLHrv++FLbkAtpw==",
+      "path": "supabase.gotrue/8.15.0",
+      "hashPath": "supabase.gotrue.8.15.0.nupkg.sha512"
+    },
+    "Supabase.Postgrest/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KkReSInFkJYlz+91RmDBRbZaM6XaSXREtS6wZ2gUoIxuB8ulU97zr5p+XA/c6070Ys4DSWUTo6MaPd6ga2ACIQ==",
+      "path": "supabase.postgrest/8.15.0",
+      "hashPath": "supabase.postgrest.8.15.0.nupkg.sha512"
+    },
+    "Supabase.Realtime/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4GXcacam9/1d5d3LgFKulQZ7o8sZnI48KWhiDeBCJPmqK9r3yxSSyttPYJA7JXSKl/Dkl69vbdX1+EllHvimiw==",
+      "path": "supabase.realtime/8.15.0",
+      "hashPath": "supabase.realtime.8.15.0.nupkg.sha512"
+    },
+    "Supabase.Storage/8.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vG0fUH6rYmX70XNskyYSqe1waOD7dmHQkWTShrRho2mvxZasd2xmPpAJIdktWvS3HhU59LN/QOlArD4a9hixbA==",
+      "path": "supabase.storage/8.15.0",
+      "hashPath": "supabase.storage.8.15.0.nupkg.sha512"
+    },
+    "System.IdentityModel.Tokens.Jwt/7.7.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xqg/Al8bXC7+K54sy9F095rkWGBHQ5aLXaBg0zWEbzDWx442DMP8xCJaSugHpYwOyW9gC0pyq5XWpWYN50IqIA==",
+      "path": "system.identitymodel.tokens.jwt/7.7.3",
+      "hashPath": "system.identitymodel.tokens.jwt.7.7.3.nupkg.sha512"
+    },
     "System.Numerics.Tensors/9.0.0": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-hyJB4UlpAi19Xr9AXzu2NuagKC4lPfHObNMEAA0HmqFz2rX7wKgzeYzO/jM/eBHDhnUGFFEjk5cOoJaxqg5J4A==",
       "path": "system.numerics.tensors/9.0.0",
       "hashPath": "system.numerics.tensors.9.0.0.nupkg.sha512"
+    },
+    "System.Reactive/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-M5cCC1ZMkZr9jbSQGTHnVkb5TDN67qWCV7AP8TAHdGkvDlu0puT5NzemESNn9+HkYIDpWpocP68/i+/ame2/2w==",
+      "path": "system.reactive/6.1.0",
+      "hashPath": "system.reactive.6.1.0.nupkg.sha512"
+    },
+    "Websocket.Client/5.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sOUd8f3jTgdidTLAJXtzFbnA6pJVtrjTaUTQupWBOk4PZupop2af59o61PKuE4wUUXga4hWkPTEekVJFktp3Vg==",
+      "path": "websocket.client/5.5.1",
+      "hashPath": "websocket.client.5.5.1.nupkg.sha512"
     },
     "Microsoft.Maui.Controls.HotReload.Forms/18.0.0.0": {
       "type": "reference",

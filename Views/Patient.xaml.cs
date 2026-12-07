@@ -1,7 +1,7 @@
 using System.Collections.ObjectModel;
+using System.Globalization;
+using System.Text;
 using Ex_labs.Models;
-using Supabase.Postgrest.Attributes;
-using Supabase.Postgrest.Models;
 using Entry = Ex_labs.Models.Entry;
 
 namespace Ex_labs.Views;
@@ -9,6 +9,8 @@ namespace Ex_labs.Views;
 public partial class PatientPage : ContentPage
 {
     private readonly Supabase.Client _supabase;
+    private readonly IServiceProvider? _services;
+    private PatientRecord? _currentPatient;
     private readonly ObservableCollection<PatientAppointmentItem> _allAppointments = new();
 
     public ObservableCollection<PatientAppointmentItem> FilteredAppointments { get; } = new();
@@ -17,9 +19,16 @@ public partial class PatientPage : ContentPage
 
     public string SearchText { get; set; } = string.Empty;
 
-    public PatientPage(Supabase.Client supabase)
+    public PatientPage(Supabase.Client supabase, PatientRecord? currentPatient = null)
+        : this(supabase, null, currentPatient)
+    {
+    }
+
+    public PatientPage(Supabase.Client supabase, IServiceProvider? services, PatientRecord? currentPatient = null)
     {
         _supabase = supabase;
+        _services = services;
+        _currentPatient = currentPatient;
         InitializeComponent();
         BindingContext = this;
     }
@@ -28,6 +37,131 @@ public partial class PatientPage : ContentPage
     {
         base.OnAppearing();
         await LoadPatientEntriesFromSupabaseAsync();
+    }
+
+    private async void OnLogoutClicked(object sender, EventArgs e)
+    {
+        bool confirm = await DisplayAlert(
+            "Cerrar sesión",
+            "¿Deseas cerrar la sesión actual?",
+            "Cerrar sesión",
+            "Cancelar");
+
+        if (!confirm)
+            return;
+
+        _currentPatient = null;
+        _allAppointments.Clear();
+        FilteredAppointments.Clear();
+        SearchText = string.Empty;
+        OnPropertyChanged(nameof(SearchText));
+        OnPropertyChanged(nameof(AppointmentCount));
+
+        try
+        {
+            if (_supabase.Auth.CurrentSession is not null)
+            {
+                await _supabase.Auth.SignOut();
+            }
+        }
+        catch
+        {
+            // Continuar con limpieza local aunque no haya sesión Auth activa
+        }
+
+        var loginPage = _services?.GetService<LoginPage>() ?? new LoginPage(_supabase, _services!);
+        loginPage.ResetLoginState();
+
+        if (Application.Current?.MainPage is NavigationPage navPage)
+        {
+            await navPage.Navigation.PushAsync(loginPage);
+            var existingPages = navPage.Navigation.NavigationStack
+                .Where(p => p != loginPage)
+                .ToList();
+
+            foreach (var page in existingPages)
+            {
+                navPage.Navigation.RemovePage(page);
+            }
+        }
+        else if (Application.Current is not null)
+        {
+            Application.Current.MainPage = new NavigationPage(loginPage);
+        }
+    }
+
+    private static string NormalizeText(string? value)
+    {
+        if (string.IsNullOrWhiteSpace(value))
+            return string.Empty;
+
+        string normalized = value.Trim().Normalize(NormalizationForm.FormD);
+        var sb = new StringBuilder(normalized.Length);
+
+        foreach (char c in normalized)
+        {
+            if (CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark)
+            {
+                sb.Append(char.ToLowerInvariant(c));
+            }
+        }
+
+        return string.Join(" ", sb.ToString().Split(' ', StringSplitOptions.RemoveEmptyEntries));
+    }
+
+    private HashSet<string> GetPatientNameCandidates()
+    {
+        var candidates = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+        if (_currentPatient is null)
+            return candidates;
+
+        string first = NormalizeText(_currentPatient.FirstName);
+        string paternal = NormalizeText(_currentPatient.PaternalLastName);
+        string maternal = NormalizeText(_currentPatient.MaternalLastName);
+
+        if (!string.IsNullOrWhiteSpace(first) && !string.IsNullOrWhiteSpace(paternal))
+        {
+            candidates.Add($"{first} {paternal}");
+            candidates.Add($"{paternal} {first}");
+
+            if (!string.IsNullOrWhiteSpace(maternal))
+            {
+                candidates.Add($"{first} {paternal} {maternal}");
+                candidates.Add($"{paternal} {maternal} {first}");
+            }
+        }
+        else if (!string.IsNullOrWhiteSpace(first))
+        {
+            candidates.Add(first);
+        }
+
+        return candidates;
+    }
+
+    private bool BelongsToCurrentPatient(Entry entry)
+    {
+        if (_currentPatient is null)
+            return true;
+
+        string entryPatient = NormalizeText(entry.PatientName);
+        if (string.IsNullOrWhiteSpace(entryPatient))
+            return false;
+
+        var candidates = GetPatientNameCandidates();
+        if (candidates.Contains(entryPatient))
+            return true;
+
+        string first = NormalizeText(_currentPatient.FirstName);
+        string paternal = NormalizeText(_currentPatient.PaternalLastName);
+
+        if (!string.IsNullOrWhiteSpace(first) && !string.IsNullOrWhiteSpace(paternal))
+        {
+            var tokens = entryPatient.Split(' ', StringSplitOptions.RemoveEmptyEntries).ToHashSet();
+            return tokens.Contains(first) && tokens.Contains(paternal);
+        }
+
+        return false;
     }
 
     private async Task LoadPatientEntriesFromSupabaseAsync()
@@ -42,36 +176,19 @@ public partial class PatientPage : ContentPage
                 .Order("created_at", Supabase.Postgrest.Constants.Ordering.Ascending)
                 .Get();
 
-            var entries = entriesResponse.Models;
-
-            var registeredByIds = entries
-                .Where(e => e.RegisteredBy.HasValue)
-                .Select(e => e.RegisteredBy!.Value)
-                .Distinct()
+            var entries = entriesResponse.Models
+                .Where(BelongsToCurrentPatient)
                 .ToList();
-
-            Dictionary<Guid, string> userNames = new();
-
-            if (registeredByIds.Count > 0)
-            {
-                var usersResponse = await _supabase
-                    .From<DoctorSummary>()
-                    .Filter("id", Supabase.Postgrest.Constants.Operator.In, registeredByIds)
-                    .Get();
-
-                userNames = usersResponse.Models
-                    .ToDictionary(u => u.Id, u => u.FullName ?? "Usuario");
-            }
 
             _allAppointments.Clear();
 
-            var culture = new System.Globalization.CultureInfo("es-ES");
+            var culture = new CultureInfo("es-ES");
 
             foreach (var entry in entries)
             {
                 string appointmentType = string.IsNullOrWhiteSpace(entry.StudyName)
                     ? (entry.Status ?? "Estudio")
-                    : entry.StudyName;
+                    : entry.StudyName.Trim();
 
                 DateTimeOffset? displayTime = entry.DeliveryAt ?? entry.CreatedAt;
 
@@ -88,10 +205,8 @@ public partial class PatientPage : ContentPage
                     : string.Empty;
 
                 string subtitle = !string.IsNullOrWhiteSpace(entry.PatientName)
-                    ? entry.PatientName
-                    : (entry.RegisteredBy.HasValue && userNames.TryGetValue(entry.RegisteredBy.Value, out var name)
-                        ? name
-                        : (entry.OrderNumber.HasValue ? $"Orden #{entry.OrderNumber}" : "Sin asignar"));
+                    ? entry.PatientName.Trim()
+                    : (entry.OrderNumber.HasValue ? $"Orden #{entry.OrderNumber}" : "Sin asignar");
 
                 _allAppointments.Add(new PatientAppointmentItem(
                     id: entry.Id,
@@ -113,7 +228,7 @@ public partial class PatientPage : ContentPage
 
     private async void OnNewAppointmentClicked(object sender, EventArgs e)
     {
-        var newApptPage = new PatientAppointmentModal(_supabase);
+        var newApptPage = new PatientAppointmentModal(_supabase, _currentPatient);
         await Navigation.PushAsync(newApptPage);
     }
 
@@ -191,16 +306,6 @@ public partial class PatientPage : ContentPage
 
         OnPropertyChanged(nameof(AppointmentCount));
     }
-}
-
-[Table("users")]
-public sealed class DoctorSummary : BaseModel
-{
-    [PrimaryKey("id", false)]
-    public Guid Id { get; set; }
-
-    [Column("full_name")]
-    public string? FullName { get; set; }
 }
 
 public sealed class PatientAppointmentItem

@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using Ex_labs.Models;
 using Supabase.Postgrest.Attributes;
 using Supabase.Postgrest.Models;
 
@@ -8,6 +9,7 @@ public partial class DoctorsPage : ContentPage
 {
     private readonly Supabase.Client _supabase;
     private readonly IServiceProvider _services;
+    private UserRecord? _currentDoctor;
     private readonly ObservableCollection<AppointmentItem> _allAppointments = new();
 
     public ObservableCollection<AppointmentItem> FilteredAppointments { get; } = new();
@@ -16,10 +18,11 @@ public partial class DoctorsPage : ContentPage
 
     public string SearchText { get; set; } = string.Empty;
 
-    public DoctorsPage(Supabase.Client supabase, IServiceProvider services)
+    public DoctorsPage(Supabase.Client supabase, IServiceProvider services, UserRecord? currentDoctor = null)
     {
         _supabase = supabase;
         _services = services;
+        _currentDoctor = currentDoctor;
         InitializeComponent();
         BindingContext = this;
     }
@@ -27,70 +30,125 @@ public partial class DoctorsPage : ContentPage
     protected override async void OnAppearing()
     {
         base.OnAppearing();
-        await LoadAppointmentsFromSupabaseAsync();
+        await LoadEntriesFromSupabaseAsync();
     }
 
-    private async Task LoadAppointmentsFromSupabaseAsync()
+    private async void OnLogoutClicked(object sender, EventArgs e)
+    {
+        bool confirm = await DisplayAlert(
+            "Cerrar sesión",
+            "¿Deseas cerrar la sesión actual?",
+            "Cerrar sesión",
+            "Cancelar");
+
+        if (!confirm)
+            return;
+
+        _currentDoctor = null;
+        _allAppointments.Clear();
+        FilteredAppointments.Clear();
+        SearchText = string.Empty;
+        OnPropertyChanged(nameof(SearchText));
+        OnPropertyChanged(nameof(AppointmentCount));
+
+        try
+        {
+            if (_supabase.Auth.CurrentSession is not null)
+            {
+                await _supabase.Auth.SignOut();
+            }
+        }
+        catch
+        {
+            // Continuar con limpieza local aunque no haya sesión Auth activa
+        }
+
+        var loginPage = _services.GetService<LoginPage>() ?? new LoginPage(_supabase, _services);
+        loginPage.ResetLoginState();
+
+        if (Application.Current?.MainPage is NavigationPage navPage)
+        {
+            await navPage.Navigation.PushAsync(loginPage);
+            var existingPages = navPage.Navigation.NavigationStack
+                .Where(p => p != loginPage)
+                .ToList();
+
+            foreach (var page in existingPages)
+            {
+                navPage.Navigation.RemovePage(page);
+            }
+        }
+        else if (Application.Current is not null)
+        {
+            Application.Current.MainPage = new NavigationPage(loginPage);
+        }
+    }
+
+    private async Task LoadEntriesFromSupabaseAsync()
     {
         try
         {
             await _supabase.InitializeAsync();
 
-            var appointmentsResponse = await _supabase
-                .From<Appointment>()
-                .Order("appointment_date", Supabase.Postgrest.Constants.Ordering.Ascending)
-                .Order("start_time", Supabase.Postgrest.Constants.Ordering.Ascending)
+            var response = await _supabase
+                .From<LabEntryRecord>()
+                .Order("order_number", Supabase.Postgrest.Constants.Ordering.Ascending)
                 .Get();
 
-            var appointments = appointmentsResponse.Models;
+            IEnumerable<LabEntryRecord> rows = response.Models;
 
-            var patientIds = appointments
-                .Where(a => a.PatientId.HasValue)
-                .Select(a => a.PatientId!.Value)
-                .Distinct()
-                .ToList();
-
-            Dictionary<Guid, string> patientNames = new();
-
-            if (patientIds.Count > 0)
+            // Filtro estricto: solo entradas asignadas al médico autenticado
+            if (_currentDoctor is not null)
             {
-                var patientsResponse = await _supabase
-                    .From<PatientSummary>()
-                    .Filter("id", Supabase.Postgrest.Constants.Operator.In, patientIds)
-                    .Get();
+                string doctorIdStr = _currentDoctor.Id.ToString().Trim();
+                string doctorName = (_currentDoctor.FullName ?? string.Empty).Trim();
 
-                patientNames = patientsResponse.Models
-                    .ToDictionary(p => p.Id, p => p.FullName ?? "Paciente sin nombre");
+                rows = rows.Where(e =>
+                    (!string.IsNullOrWhiteSpace(doctorIdStr) &&
+                     doctorIdStr != Guid.Empty.ToString() &&
+                     !string.IsNullOrWhiteSpace(e.DoctorId) &&
+                     string.Equals(e.DoctorId.Trim(), doctorIdStr, StringComparison.OrdinalIgnoreCase)) ||
+                    (!string.IsNullOrWhiteSpace(doctorName) &&
+                     !string.IsNullOrWhiteSpace(e.DoctorName) &&
+                     string.Equals(e.DoctorName.Trim(), doctorName, StringComparison.OrdinalIgnoreCase)));
+            }
+            else
+            {
+                rows = Enumerable.Empty<LabEntryRecord>();
             }
 
             _allAppointments.Clear();
 
-            foreach (var appt in appointments)
+            foreach (var entry in rows)
             {
-                string patientName = appt.PatientId.HasValue && patientNames.TryGetValue(appt.PatientId.Value, out var name)
-                    ? name
-                    : $"Cita #{appt.AppointmentCode}";
+                string patientName = string.IsNullOrWhiteSpace(entry.PatientName)
+                    ? $"Orden #{entry.OrderNumber}"
+                    : entry.PatientName.Trim();
 
-                string appointmentType = string.IsNullOrWhiteSpace(appt.Reason)
-                    ? (appt.Status ?? "Consulta")
-                    : appt.Reason;
+                string studyAndStatus = string.IsNullOrWhiteSpace(entry.StudyName)
+                    ? (entry.Status ?? "Entrada")
+                    : $"{entry.StudyName.Trim()} · {entry.Status ?? "Abierto"}";
 
-                string formattedDate = appt.AppointmentDate.HasValue
-                    ? appt.AppointmentDate.Value.ToString("dd 'de' MMMM", new System.Globalization.CultureInfo("es-ES"))
-                    : "Sin fecha";
+                string formattedDate = entry.DeliveryAt.HasValue
+                    ? entry.DeliveryAt.Value.ToLocalTime().ToString("dd 'de' MMMM", new System.Globalization.CultureInfo("es-ES"))
+                    : (entry.CreatedAt.HasValue
+                        ? entry.CreatedAt.Value.ToLocalTime().ToString("dd 'de' MMMM", new System.Globalization.CultureInfo("es-ES"))
+                        : "Sin fecha");
 
-                string formattedTime = appt.StartTime.HasValue
-                    ? appt.StartTime.Value.ToString("hh:mm tt", new System.Globalization.CultureInfo("es-ES"))
-                    : "Sin hora";
+                string formattedTime = entry.DeliveryAt.HasValue
+                    ? entry.DeliveryAt.Value.ToLocalTime().ToString("hh:mm tt", new System.Globalization.CultureInfo("es-ES"))
+                    : (entry.CreatedAt.HasValue
+                        ? entry.CreatedAt.Value.ToLocalTime().ToString("hh:mm tt", new System.Globalization.CultureInfo("es-ES"))
+                        : "Sin hora");
 
-                _allAppointments.Add(new AppointmentItem(patientName, appointmentType, formattedDate, formattedTime));
+                _allAppointments.Add(new AppointmentItem(patientName, studyAndStatus, formattedDate, formattedTime));
             }
 
             FilterAppointments();
         }
         catch (Exception ex)
         {
-            await DisplayAlert("Error", $"No se pudieron cargar las citas: {ex.Message}", "OK");
+            await DisplayAlert("Error", $"No se pudieron cargar las entradas: {ex.Message}", "OK");
         }
     }
 
@@ -103,15 +161,13 @@ public partial class DoctorsPage : ContentPage
     private async void OnFilterClicked(object sender, EventArgs e)
     {
         string? selectedType = await DisplayActionSheet(
-            "Filtrar por tipo de cita",
+            "Filtrar por estudio o estado",
             "Cancelar",
             null,
             "Todas",
-            "Consulta de seguimiento",
-            "Resultados de laboratorio",
-            "Consulta general",
-            "Control de tratamiento",
-            "Primera consulta");
+            "Analisis de Sangre",
+            "Abierto",
+            "Cerrado");
 
         if (selectedType is null or "Cancelar")
         {
@@ -142,7 +198,7 @@ public partial class DoctorsPage : ContentPage
             (string.IsNullOrWhiteSpace(search)
              || appointment.PatientName.Contains(search, StringComparison.OrdinalIgnoreCase)
              || appointment.AppointmentType.Contains(search, StringComparison.OrdinalIgnoreCase))
-            && (appointmentType is null || appointment.AppointmentType.Equals(appointmentType, StringComparison.OrdinalIgnoreCase)));
+            && (appointmentType is null || appointment.AppointmentType.Contains(appointmentType, StringComparison.OrdinalIgnoreCase)));
 
         FilteredAppointments.Clear();
         foreach (AppointmentItem appointment in results)
@@ -152,22 +208,52 @@ public partial class DoctorsPage : ContentPage
 
         OnPropertyChanged(nameof(AppointmentCount));
     }
-
-    private async void OnCreateEntryClicked(object sender, EventArgs e)
-    {
-        var modalPage = _services.GetService<Appointments_Doctor>() ?? new Appointments_Doctor(_supabase, _services);
-        await Navigation.PushAsync(modalPage);
-    }
 }
 
-[Table("patients")]
-public sealed class PatientSummary : BaseModel
+[Table("entries")]
+public sealed class LabEntryRecord : BaseModel
 {
     [PrimaryKey("id", false)]
     public Guid Id { get; set; }
 
-    [Column("full_name")]
-    public string? FullName { get; set; }
+    [Column("order_number")]
+    public int OrderNumber { get; set; }
+
+    [Column("study_name")]
+    public string? StudyName { get; set; }
+
+    [Column("patient_name")]
+    public string? PatientName { get; set; }
+
+    [Column("patient_age")]
+    public int? PatientAge { get; set; }
+
+    [Column("patient_gender")]
+    public string? PatientGender { get; set; }
+
+    [Column("status")]
+    public string? Status { get; set; }
+
+    [Column("result_file_url")]
+    public string? ResultFileUrl { get; set; }
+
+    [Column("registered_by")]
+    public string? RegisteredBy { get; set; }
+
+    [Column("created_at")]
+    public DateTime? CreatedAt { get; set; }
+
+    [Column("delivery_at")]
+    public DateTime? DeliveryAt { get; set; }
+
+    [Column("study_id")]
+    public string? StudyId { get; set; }
+
+    [Column("doctor_id")]
+    public string? DoctorId { get; set; }
+
+    [Column("doctor_name")]
+    public string? DoctorName { get; set; }
 }
 
 public sealed class AppointmentItem

@@ -8,11 +8,11 @@
       },
       {
         "name": "Microsoft.MacCatalyst",
-        "version": "27.2.10000"
+        "version": "26.0.11017"
       },
       {
         "name": "Microsoft.MacCatalyst.Runtimes",
-        "version": "27.2.10000"
+        "version": "26.0.11017"
       }
     ],
     "configProperties": {
@@ -32,7 +32,7 @@
       "System.Runtime.InteropServices.EnableConsumingManagedCodeFromNativeHosting": false,
       "System.Runtime.InteropServices.EnableCppCLIHostActivation": false,
       "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false,
-      "System.StartupHookProvider.IsSupported": true,
+      "System.StartupHookProvider.IsSupported": false,
       "System.Text.Encoding.EnableUnsafeUTF7Encoding": false,
       "System.Text.Json.JsonSerializer.IsReflectionEnabledByDefault": true,
       "System.Threading.Thread.EnableAutoreleasePool": true,

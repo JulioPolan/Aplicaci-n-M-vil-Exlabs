@@ -77,27 +77,38 @@
                 </Grid>
             </Border>
 
-            <!-- Título de sección + botón Nueva cita -->
-            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+            <!-- Título de sección + acciones -->
+            <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
                 <Label Grid.Column="0"
-           Text="Próximas citas"
-           FontSize="18"
-           FontAttributes="Bold"
-           TextColor="#2C3E50"
-           VerticalOptions="Center" />
+                       Text="Próximas citas"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="#2C3E50"
+                       VerticalOptions="Center" />
 
                 <Button Grid.Column="1"
-            Text="+ Nueva cita"
-            Clicked="OnNewAppointmentClicked"
-            BackgroundColor="#008FB8"
-            TextColor="White"
-            FontSize="13"
-            FontAttributes="Bold"
-            CornerRadius="12"
-            Padding="14,8"
-            VerticalOptions="Center" />
+                        Text="+ Nueva cita"
+                        Clicked="OnNewAppointmentClicked"
+                        BackgroundColor="#008FB8"
+                        TextColor="White"
+                        FontSize="13"
+                        FontAttributes="Bold"
+                        CornerRadius="12"
+                        Padding="12,8"
+                        VerticalOptions="Center" />
+
+                <Button Grid.Column="2"
+                        Text="Cerrar sesión"
+                        Clicked="OnLogoutClicked"
+                        BackgroundColor="#FDECEA"
+                        TextColor="#C0392B"
+                        FontSize="13"
+                        FontAttributes="Bold"
+                        CornerRadius="12"
+                        Padding="12,8"
+                        VerticalOptions="Center" />
             </Grid>
-            
+
             <!-- Lista de citas del paciente -->
             <CollectionView ItemsSource="{Binding FilteredAppointments}"
                             SelectionMode="None"

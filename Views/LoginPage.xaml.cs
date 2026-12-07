@@ -7,37 +7,23 @@ public partial class LoginPage : ContentPage
 {
     private readonly Client _supabase;
     private readonly IServiceProvider _services;
-    private string _selectedRole = "Patient";
 
     public LoginPage(Client supabase, IServiceProvider services)
     {
         _supabase = supabase;
         _services = services;
         InitializeComponent();
-        UpdateRoleVisualState();
     }
 
-    private void OnSelectPatientClicked(object sender, EventArgs e)
+    public void ResetLoginState()
     {
-        _selectedRole = "Patient";
-        UpdateRoleVisualState();
-    }
-
-    private void OnSelectWorkerClicked(object sender, EventArgs e)
-    {
-        _selectedRole = "Worker";
-        UpdateRoleVisualState();
-    }
-
-    private void UpdateRoleVisualState()
-    {
-        bool isPatient = _selectedRole == "Patient";
-
-        BtnRolePatient.BackgroundColor = isPatient ? Color.FromArgb("#008FB8") : Color.FromArgb("#E6F2F7");
-        BtnRolePatient.TextColor = isPatient ? Colors.White : Color.FromArgb("#006B8F");
-
-        BtnRoleWorker.BackgroundColor = !isPatient ? Color.FromArgb("#008FB8") : Color.FromArgb("#E6F2F7");
-        BtnRoleWorker.TextColor = !isPatient ? Colors.White : Color.FromArgb("#006B8F");
+        EmailEntry.Text = string.Empty;
+        PasswordEntry.Text = string.Empty;
+        PasswordEntry.IsPassword = true;
+        BtnTogglePassword.Text = "Ver";
+        ErrorLabel.Text = string.Empty;
+        ErrorLabel.IsVisible = false;
+        SetLoading(false);
     }
 
     private void OnTogglePasswordClicked(object sender, EventArgs e)
@@ -55,7 +41,7 @@ public partial class LoginPage : ContentPage
 
         if (string.IsNullOrWhiteSpace(identifier) || string.IsNullOrWhiteSpace(password))
         {
-            ShowError("Por favor ingresa tu correo/usuario y contraseña.");
+            ShowError("Por favor ingresa tu correo o usuario y contraseña.");
             return;
         }
 
@@ -64,53 +50,60 @@ public partial class LoginPage : ContentPage
         try
         {
             await _supabase.InitializeAsync();
+            string idLower = identifier.ToLowerInvariant();
 
-            if (_selectedRole == "Worker")
+            // 1. Buscar si corresponde a un médico activo
+            var usersResponse = await _supabase
+                .From<UserRecord>()
+                .Get();
+
+            var doctor = usersResponse.Models.FirstOrDefault(u =>
+                string.Equals(u.Role, "medico", StringComparison.OrdinalIgnoreCase) &&
+                u.IsActive == true &&
+                (
+                    (!string.IsNullOrWhiteSpace(u.Email) && u.Email.ToLowerInvariant() == idLower) ||
+                    (!string.IsNullOrWhiteSpace(u.Username) && u.Username.ToLowerInvariant() == idLower)
+                ));
+
+            if (doctor is not null)
             {
-                var response = await _supabase
-                    .From<UserRecord>()
-                    .Get();
-
-                string idLower = identifier.ToLowerInvariant();
-                var doctor = response.Models.FirstOrDefault(u =>
-                    string.Equals(u.Role, "medico", StringComparison.OrdinalIgnoreCase) &&
-                    u.IsActive == true &&
-                    (
-                        (!string.IsNullOrWhiteSpace(u.Email) && u.Email.ToLowerInvariant() == idLower) ||
-                        (!string.IsNullOrWhiteSpace(u.Username) && u.Username.ToLowerInvariant() == idLower)
-                    ));
-
-                if (doctor is null || string.IsNullOrEmpty(doctor.PasswordHash) || doctor.PasswordHash != password)
+                if (string.IsNullOrEmpty(doctor.PasswordHash) || doctor.PasswordHash != password)
                 {
-                    ShowError("Credenciales inválidas o usuario sin rol de médico activo.");
+                    ShowError("Contraseña incorrecta.");
                     return;
                 }
 
                 await DisplayAlert("Acceso Médico", $"Bienvenido Dr./Dra. {doctor.FullName}", "Continuar");
-                var doctorsPage = _services.GetService<DoctorsPage>() ?? new DoctorsPage(_supabase, _services);
+                var doctorsPage = new DoctorsPage(_supabase, _services, doctor);
                 await Navigation.PushAsync(doctorsPage);
+                return;
             }
-            else
+
+            // 2. Si no es médico, buscar en pacientes
+            var patientResponse = await _supabase
+                .From<PatientRecord>()
+                .Get();
+
+            var patient = patientResponse.Models.FirstOrDefault(p =>
+                !string.IsNullOrWhiteSpace(p.Email) &&
+                p.Email.ToLowerInvariant() == idLower);
+
+            if (patient is not null)
             {
-                var patientResponse = await _supabase
-                    .From<PatientRecord>()
-                    .Get();
-
-                string idLower = identifier.ToLowerInvariant();
-                var patient = patientResponse.Models.FirstOrDefault(p =>
-                    !string.IsNullOrWhiteSpace(p.Email) &&
-                    p.Email.ToLowerInvariant() == idLower);
-
-                if (patient is null || string.IsNullOrEmpty(patient.PasswordHash) || patient.PasswordHash != password)
+                if (string.IsNullOrEmpty(patient.PasswordHash) || patient.PasswordHash != password)
                 {
-                    ShowError("Correo o contraseña de paciente incorrectos.");
+                    ShowError("Contraseña incorrecta.");
                     return;
                 }
 
-                await DisplayAlert("Acceso Paciente", $"Bienvenido {patient.FirstName} {patient.PaternalLastName}", "Continuar");
-                var patientPage = _services.GetService<PatientPage>() ?? new PatientPage(_supabase);
+                string displayName = $"{patient.FirstName} {patient.PaternalLastName}".Trim();
+                await DisplayAlert("Acceso Paciente", $"Bienvenido {displayName}", "Continuar");
+                var patientPage = new PatientPage(_supabase, _services, patient);
                 await Navigation.PushAsync(patientPage);
+                return;
             }
+
+            ShowError("No se encontró ninguna cuenta con ese correo o usuario.");
         }
         catch (Exception ex)
         {
@@ -133,7 +126,6 @@ public partial class LoginPage : ContentPage
         LoadingIndicator.IsVisible = isLoading;
         LoadingIndicator.IsRunning = isLoading;
         BtnLogin.IsEnabled = !isLoading;
-        BtnRolePatient.IsEnabled = !isLoading;
-        BtnRoleWorker.IsEnabled = !isLoading;
+        BtnTogglePassword.IsEnabled = !isLoading;
     }
 }

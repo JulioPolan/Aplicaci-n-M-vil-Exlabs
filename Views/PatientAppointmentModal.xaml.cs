@@ -9,13 +9,15 @@ namespace Ex_labs.Views;
 public partial class PatientAppointmentModal : ContentPage
 {
     private readonly Supabase.Client _supabase;
+    private readonly PatientRecord? _currentPatient;
 
     public ObservableCollection<Study> Studies { get; } = new();
     public ObservableCollection<TimeSlotOption> AvailableSlots { get; } = new();
 
-    public PatientAppointmentModal(Supabase.Client supabase)
+    public PatientAppointmentModal(Supabase.Client supabase, PatientRecord? currentPatient = null)
     {
         _supabase = supabase;
+        _currentPatient = currentPatient;
         InitializeComponent();
         BindingContext = this;
 
@@ -204,9 +206,11 @@ public partial class PatientAppointmentModal : ContentPage
             int nextOrderNumber = await GetNextOrderNumberAsync();
             UserRecord? user = await GetDefaultUserAsync();
 
-            string patientName = !string.IsNullOrWhiteSpace(user?.FullName)
-                ? user.FullName!
-                : (!string.IsNullOrWhiteSpace(user?.Username) ? user.Username! : "Paciente");
+            string patientName = _currentPatient is not null
+                ? $"{_currentPatient.FirstName} {_currentPatient.PaternalLastName}".Trim()
+                : (!string.IsNullOrWhiteSpace(user?.FullName)
+                    ? user.FullName!
+                    : (!string.IsNullOrWhiteSpace(user?.Username) ? user.Username! : "Paciente"));
 
             var entry = new Entry
             {
