@@ -1,3 +1,4 @@
+using System.Text.Json;
 using Ex_labs.Models;
 using Supabase;
 
@@ -51,6 +52,85 @@ public partial class LoginPage : ContentPage
         }
     }
 
+    private static JsonElement? ExtractFirstRpcRow(object? rawContent)
+    {
+        if (rawContent is null)
+            return null;
+
+        string json = rawContent is string s ? s : JsonSerializer.Serialize(rawContent);
+        if (string.IsNullOrWhiteSpace(json))
+            return null;
+
+        using JsonDocument doc = JsonDocument.Parse(json);
+        JsonElement root = doc.RootElement;
+
+        if (root.ValueKind == JsonValueKind.Array)
+        {
+            if (root.GetArrayLength() == 0)
+                return null;
+
+            return root[0].Clone();
+        }
+
+        if (root.ValueKind == JsonValueKind.Object)
+        {
+            return root.Clone();
+        }
+
+        return null;
+    }
+
+    private static string? GetJsonString(JsonElement el, string propName)
+    {
+        if (!el.TryGetProperty(propName, out JsonElement prop) || prop.ValueKind == JsonValueKind.Null)
+            return null;
+
+        return prop.ValueKind == JsonValueKind.String ? prop.GetString() : prop.ToString();
+    }
+
+    private static Guid GetJsonGuid(JsonElement el, string propName)
+    {
+        string? val = GetJsonString(el, propName);
+        return Guid.TryParse(val, out Guid guid) ? guid : Guid.Empty;
+    }
+
+    private static Guid? GetJsonNullableGuid(JsonElement el, string propName)
+    {
+        string? val = GetJsonString(el, propName);
+        return Guid.TryParse(val, out Guid guid) ? guid : null;
+    }
+
+    private static bool? GetJsonNullableBool(JsonElement el, string propName)
+    {
+        if (!el.TryGetProperty(propName, out JsonElement prop) || prop.ValueKind == JsonValueKind.Null)
+            return null;
+
+        if (prop.ValueKind == JsonValueKind.True) return true;
+        if (prop.ValueKind == JsonValueKind.False) return false;
+
+        return bool.TryParse(prop.ToString(), out bool b) ? b : null;
+    }
+
+    private static int GetJsonInt(JsonElement el, string propName)
+    {
+        if (!el.TryGetProperty(propName, out JsonElement prop) || prop.ValueKind == JsonValueKind.Null)
+            return 0;
+
+        if (prop.ValueKind == JsonValueKind.Number && prop.TryGetInt32(out int num))
+            return num;
+
+        return int.TryParse(prop.ToString(), out int parsed) ? parsed : 0;
+    }
+
+    private static DateTime? GetJsonNullableDateTime(JsonElement el, string propName)
+    {
+        string? val = GetJsonString(el, propName);
+        if (string.IsNullOrWhiteSpace(val))
+            return null;
+
+        return DateTime.TryParse(val, out DateTime dt) ? dt : null;
+    }
+
     private async void OnLoginClicked(object sender, EventArgs e)
     {
         ErrorLabel.IsVisible = false;
@@ -69,28 +149,44 @@ public partial class LoginPage : ContentPage
         try
         {
             await EnsureSupabaseInitializedAsync();
-            string idLower = identifier.ToLowerInvariant();
 
-            // 1. Buscar si corresponde a un médico activo
-            var usersResponse = await _supabase
-                .From<UserRecord>()
-                .Get();
-
-            var doctor = usersResponse.Models.FirstOrDefault(u =>
-                string.Equals(u.Role, "medico", StringComparison.OrdinalIgnoreCase) &&
-                u.IsActive == true &&
-                (
-                    (!string.IsNullOrWhiteSpace(u.Email) && u.Email.ToLowerInvariant() == idLower) ||
-                    (!string.IsNullOrWhiteSpace(u.Username) && u.Username.ToLowerInvariant() == idLower)
-                ));
-
-            if (doctor is not null)
+            var rpcParams = new Dictionary<string, object>
             {
-                if (string.IsNullOrEmpty(doctor.PasswordHash) || doctor.PasswordHash != password)
+                { "p_identifier", identifier },
+                { "p_plain_password", password }
+            };
+
+            // 1. Validar si corresponde a un usuario / médico activo vía RPC (bcrypt en servidor)
+            var userRpcResponse = await _supabase.Rpc("verify_user_login", rpcParams);
+            JsonElement? userRow = ExtractFirstRpcRow(userRpcResponse?.Content);
+
+            if (userRow is JsonElement uEl)
+            {
+                bool isActive = GetJsonNullableBool(uEl, "is_active") ?? true;
+                string role = GetJsonString(uEl, "role") ?? string.Empty;
+
+                if (!isActive)
                 {
-                    ShowError("Contraseña incorrecta.");
+                    ShowError("Tu cuenta está inactiva.");
                     return;
                 }
+
+                if (!string.Equals(role, "medico", StringComparison.OrdinalIgnoreCase))
+                {
+                    ShowError("Este acceso móvil es exclusivo para médicos y pacientes.");
+                    return;
+                }
+
+                var doctor = new UserRecord
+                {
+                    Id = GetJsonGuid(uEl, "id"),
+                    FullName = GetJsonString(uEl, "full_name"),
+                    Username = GetJsonString(uEl, "username"),
+                    Email = GetJsonString(uEl, "email"),
+                    Role = role,
+                    Phone = GetJsonString(uEl, "phone"),
+                    IsActive = isActive
+                };
 
                 await DisplayAlert("Acceso Médico", $"Bienvenido Dr./Dra. {doctor.FullName}", "Continuar");
                 var doctorsPage = new DoctorsPage(_supabase, _services, doctor);
@@ -98,22 +194,24 @@ public partial class LoginPage : ContentPage
                 return;
             }
 
-            // 2. Si no es médico, buscar en pacientes
-            var patientResponse = await _supabase
-                .From<PatientRecord>()
-                .Get();
+            // 2. Si no es médico, validar si corresponde a un paciente vía RPC (bcrypt en servidor)
+            var patientRpcResponse = await _supabase.Rpc("verify_patient_login", rpcParams);
+            JsonElement? patientRow = ExtractFirstRpcRow(patientRpcResponse?.Content);
 
-            var patient = patientResponse.Models.FirstOrDefault(p =>
-                !string.IsNullOrWhiteSpace(p.Email) &&
-                p.Email.ToLowerInvariant() == idLower);
-
-            if (patient is not null)
+            if (patientRow is JsonElement pEl)
             {
-                if (string.IsNullOrEmpty(patient.PasswordHash) || patient.PasswordHash != password)
+                var patient = new PatientRecord
                 {
-                    ShowError("Contraseña incorrecta.");
-                    return;
-                }
+                    Id = GetJsonGuid(pEl, "id"),
+                    PatientCode = GetJsonInt(pEl, "patient_code"),
+                    PaternalLastName = GetJsonString(pEl, "paternal_last_name"),
+                    MaternalLastName = GetJsonString(pEl, "maternal_last_name"),
+                    FirstName = GetJsonString(pEl, "first_name"),
+                    BirthDate = GetJsonNullableDateTime(pEl, "birth_date"),
+                    Gender = GetJsonString(pEl, "gender"),
+                    Email = GetJsonString(pEl, "email"),
+                    AssignedDoctorId = GetJsonNullableGuid(pEl, "assigned_doctor_id")
+                };
 
                 string displayName = $"{patient.FirstName} {patient.PaternalLastName}".Trim();
                 await DisplayAlert("Acceso Paciente", $"Bienvenido {displayName}", "Continuar");
@@ -122,7 +220,7 @@ public partial class LoginPage : ContentPage
                 return;
             }
 
-            ShowError("No se encontró ninguna cuenta con ese correo o usuario.");
+            ShowError("Credenciales incorrectas o cuenta no encontrada.");
         }
         catch (Exception ex)
         {
