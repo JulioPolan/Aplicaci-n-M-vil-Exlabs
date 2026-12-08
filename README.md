@@ -62,5 +62,4 @@ Asegúrate de tener un Emulador Android iniciado (API 21 o superior) o un dispos
   ```bash
   dotnet build Exlabs.csproj -t:Run -f net10.0-android
   ```
-3. Configurar la API Key para la API de correos en el archivo de BrevoEmailService y sin espacios.
-  ``````
+
