@@ -7,6 +7,7 @@ public partial class LoginPage : ContentPage
 {
     private readonly Client _supabase;
     private readonly IServiceProvider _services;
+    private bool _isSupabaseInitialized;
 
     public LoginPage(Client supabase, IServiceProvider services)
     {
@@ -32,6 +33,24 @@ public partial class LoginPage : ContentPage
         BtnTogglePassword.Text = PasswordEntry.IsPassword ? "Ver" : "Ocultar";
     }
 
+    private async Task EnsureSupabaseInitializedAsync()
+    {
+        if (_isSupabaseInitialized)
+            return;
+
+        try
+        {
+            await _supabase.InitializeAsync();
+            _isSupabaseInitialized = true;
+        }
+        catch (NotImplementedException)
+        {
+            // En algunas configuraciones de Supabase cliente en MAUI, algún submódulo opcional
+            // lanza NotImplementedException en InitializeAsync aunque Postgrest funcione.
+            _isSupabaseInitialized = true;
+        }
+    }
+
     private async void OnLoginClicked(object sender, EventArgs e)
     {
         ErrorLabel.IsVisible = false;
@@ -49,7 +68,7 @@ public partial class LoginPage : ContentPage
 
         try
         {
-            await _supabase.InitializeAsync();
+            await EnsureSupabaseInitializedAsync();
             string idLower = identifier.ToLowerInvariant();
 
             // 1. Buscar si corresponde a un médico activo

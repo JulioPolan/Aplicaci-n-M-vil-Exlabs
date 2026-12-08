@@ -55,144 +55,6 @@
     <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\f\OpenSans-Semibold.ttf">
       <PackagePath>OpenSans-Semibold.ttf</PackagePath>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appicon.ico">
-      <PackagePath>appicon.ico</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLargeTile.scale-100.png">
-      <PackagePath>appiconLargeTile.scale-100.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLargeTile.scale-125.png">
-      <PackagePath>appiconLargeTile.scale-125.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLargeTile.scale-150.png">
-      <PackagePath>appiconLargeTile.scale-150.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLargeTile.scale-200.png">
-      <PackagePath>appiconLargeTile.scale-200.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLargeTile.scale-400.png">
-      <PackagePath>appiconLargeTile.scale-400.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-16.png">
-      <PackagePath>appiconLogo.altform-lightunplated_targetsize-16.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-24.png">
-      <PackagePath>appiconLogo.altform-lightunplated_targetsize-24.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-256.png">
-      <PackagePath>appiconLogo.altform-lightunplated_targetsize-256.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-32.png">
-      <PackagePath>appiconLogo.altform-lightunplated_targetsize-32.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-lightunplated_targetsize-48.png">
-      <PackagePath>appiconLogo.altform-lightunplated_targetsize-48.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-16.png">
-      <PackagePath>appiconLogo.altform-unplated_targetsize-16.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-24.png">
-      <PackagePath>appiconLogo.altform-unplated_targetsize-24.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-256.png">
-      <PackagePath>appiconLogo.altform-unplated_targetsize-256.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-32.png">
-      <PackagePath>appiconLogo.altform-unplated_targetsize-32.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.altform-unplated_targetsize-48.png">
-      <PackagePath>appiconLogo.altform-unplated_targetsize-48.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.scale-100.png">
-      <PackagePath>appiconLogo.scale-100.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.scale-125.png">
-      <PackagePath>appiconLogo.scale-125.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.scale-150.png">
-      <PackagePath>appiconLogo.scale-150.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.scale-200.png">
-      <PackagePath>appiconLogo.scale-200.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.scale-400.png">
-      <PackagePath>appiconLogo.scale-400.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.targetsize-16.png">
-      <PackagePath>appiconLogo.targetsize-16.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.targetsize-24.png">
-      <PackagePath>appiconLogo.targetsize-24.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.targetsize-256.png">
-      <PackagePath>appiconLogo.targetsize-256.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.targetsize-32.png">
-      <PackagePath>appiconLogo.targetsize-32.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconLogo.targetsize-48.png">
-      <PackagePath>appiconLogo.targetsize-48.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconMediumTile.scale-100.png">
-      <PackagePath>appiconMediumTile.scale-100.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconMediumTile.scale-125.png">
-      <PackagePath>appiconMediumTile.scale-125.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconMediumTile.scale-150.png">
-      <PackagePath>appiconMediumTile.scale-150.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconMediumTile.scale-200.png">
-      <PackagePath>appiconMediumTile.scale-200.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconMediumTile.scale-400.png">
-      <PackagePath>appiconMediumTile.scale-400.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconSmallTile.scale-100.png">
-      <PackagePath>appiconSmallTile.scale-100.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconSmallTile.scale-125.png">
-      <PackagePath>appiconSmallTile.scale-125.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconSmallTile.scale-150.png">
-      <PackagePath>appiconSmallTile.scale-150.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconSmallTile.scale-200.png">
-      <PackagePath>appiconSmallTile.scale-200.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconSmallTile.scale-400.png">
-      <PackagePath>appiconSmallTile.scale-400.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconStoreLogo.scale-100.png">
-      <PackagePath>appiconStoreLogo.scale-100.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconStoreLogo.scale-125.png">
-      <PackagePath>appiconStoreLogo.scale-125.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconStoreLogo.scale-150.png">
-      <PackagePath>appiconStoreLogo.scale-150.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconStoreLogo.scale-200.png">
-      <PackagePath>appiconStoreLogo.scale-200.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconStoreLogo.scale-400.png">
-      <PackagePath>appiconStoreLogo.scale-400.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconWideTile.scale-100.png">
-      <PackagePath>appiconWideTile.scale-100.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconWideTile.scale-125.png">
-      <PackagePath>appiconWideTile.scale-125.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconWideTile.scale-150.png">
-      <PackagePath>appiconWideTile.scale-150.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconWideTile.scale-200.png">
-      <PackagePath>appiconWideTile.scale-200.png</PackagePath>
-    </AppxPackagedFile>
-    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\appiconWideTile.scale-400.png">
-      <PackagePath>appiconWideTile.scale-400.png</PackagePath>
-    </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\dotnet_bot.scale-100.png">
       <PackagePath>dotnet_bot.scale-100.png</PackagePath>
     </AppxPackagedFile>
@@ -207,6 +69,144 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\dotnet_bot.scale-400.png">
       <PackagePath>dotnet_bot.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\excono.ico">
+      <PackagePath>excono.ico</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLargeTile.scale-100.png">
+      <PackagePath>exconoLargeTile.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLargeTile.scale-125.png">
+      <PackagePath>exconoLargeTile.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLargeTile.scale-150.png">
+      <PackagePath>exconoLargeTile.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLargeTile.scale-200.png">
+      <PackagePath>exconoLargeTile.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLargeTile.scale-400.png">
+      <PackagePath>exconoLargeTile.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-lightunplated_targetsize-16.png">
+      <PackagePath>exconoLogo.altform-lightunplated_targetsize-16.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-lightunplated_targetsize-24.png">
+      <PackagePath>exconoLogo.altform-lightunplated_targetsize-24.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-lightunplated_targetsize-256.png">
+      <PackagePath>exconoLogo.altform-lightunplated_targetsize-256.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-lightunplated_targetsize-32.png">
+      <PackagePath>exconoLogo.altform-lightunplated_targetsize-32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-lightunplated_targetsize-48.png">
+      <PackagePath>exconoLogo.altform-lightunplated_targetsize-48.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-unplated_targetsize-16.png">
+      <PackagePath>exconoLogo.altform-unplated_targetsize-16.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-unplated_targetsize-24.png">
+      <PackagePath>exconoLogo.altform-unplated_targetsize-24.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-unplated_targetsize-256.png">
+      <PackagePath>exconoLogo.altform-unplated_targetsize-256.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-unplated_targetsize-32.png">
+      <PackagePath>exconoLogo.altform-unplated_targetsize-32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.altform-unplated_targetsize-48.png">
+      <PackagePath>exconoLogo.altform-unplated_targetsize-48.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.scale-100.png">
+      <PackagePath>exconoLogo.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.scale-125.png">
+      <PackagePath>exconoLogo.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.scale-150.png">
+      <PackagePath>exconoLogo.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.scale-200.png">
+      <PackagePath>exconoLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.scale-400.png">
+      <PackagePath>exconoLogo.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.targetsize-16.png">
+      <PackagePath>exconoLogo.targetsize-16.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.targetsize-24.png">
+      <PackagePath>exconoLogo.targetsize-24.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.targetsize-256.png">
+      <PackagePath>exconoLogo.targetsize-256.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.targetsize-32.png">
+      <PackagePath>exconoLogo.targetsize-32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoLogo.targetsize-48.png">
+      <PackagePath>exconoLogo.targetsize-48.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoMediumTile.scale-100.png">
+      <PackagePath>exconoMediumTile.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoMediumTile.scale-125.png">
+      <PackagePath>exconoMediumTile.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoMediumTile.scale-150.png">
+      <PackagePath>exconoMediumTile.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoMediumTile.scale-200.png">
+      <PackagePath>exconoMediumTile.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoMediumTile.scale-400.png">
+      <PackagePath>exconoMediumTile.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoSmallTile.scale-100.png">
+      <PackagePath>exconoSmallTile.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoSmallTile.scale-125.png">
+      <PackagePath>exconoSmallTile.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoSmallTile.scale-150.png">
+      <PackagePath>exconoSmallTile.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoSmallTile.scale-200.png">
+      <PackagePath>exconoSmallTile.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoSmallTile.scale-400.png">
+      <PackagePath>exconoSmallTile.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoStoreLogo.scale-100.png">
+      <PackagePath>exconoStoreLogo.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoStoreLogo.scale-125.png">
+      <PackagePath>exconoStoreLogo.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoStoreLogo.scale-150.png">
+      <PackagePath>exconoStoreLogo.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoStoreLogo.scale-200.png">
+      <PackagePath>exconoStoreLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoStoreLogo.scale-400.png">
+      <PackagePath>exconoStoreLogo.scale-400.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoWideTile.scale-100.png">
+      <PackagePath>exconoWideTile.scale-100.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoWideTile.scale-125.png">
+      <PackagePath>exconoWideTile.scale-125.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoWideTile.scale-150.png">
+      <PackagePath>exconoWideTile.scale-150.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoWideTile.scale-200.png">
+      <PackagePath>exconoWideTile.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\resizetizer\r\exconoWideTile.scale-400.png">
+      <PackagePath>exconoWideTile.scale-400.png</PackagePath>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\mahat\Downloads\Exlabmovil\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Ex-labs.dll">
       <PackagePath>Ex-labs.dll</PackagePath>

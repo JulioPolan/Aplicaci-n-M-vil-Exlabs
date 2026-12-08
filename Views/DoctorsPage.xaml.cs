@@ -2,6 +2,8 @@ using System.Collections.ObjectModel;
 using Ex_labs.Models;
 using Supabase.Postgrest.Attributes;
 using Supabase.Postgrest.Models;
+using Supabase.Realtime;
+using Supabase.Realtime.PostgresChanges;
 
 namespace Ex_labs.Views;
 
@@ -10,6 +12,7 @@ public partial class DoctorsPage : ContentPage
     private readonly Supabase.Client _supabase;
     private readonly IServiceProvider _services;
     private UserRecord? _currentDoctor;
+    private RealtimeChannel? _entriesChannel;
     private readonly ObservableCollection<AppointmentItem> _allAppointments = new();
 
     public ObservableCollection<AppointmentItem> FilteredAppointments { get; } = new();
@@ -31,6 +34,61 @@ public partial class DoctorsPage : ContentPage
     {
         base.OnAppearing();
         await LoadEntriesFromSupabaseAsync();
+        await SubscribeToEntriesRealtimeAsync();
+    }
+
+    protected override void OnDisappearing()
+    {
+        base.OnDisappearing();
+        UnsubscribeFromEntriesRealtime();
+    }
+
+    private async Task SubscribeToEntriesRealtimeAsync()
+    {
+        try
+        {
+            await _supabase.InitializeAsync();
+
+            if (_entriesChannel is not null)
+            {
+                return;
+            }
+
+            var channel = _supabase.Realtime.Channel("realtime", "public", "entries", null);
+
+            channel.AddPostgresChangeHandler(
+                PostgresChangesOptions.ListenType.All,
+                async (_, _) =>
+                {
+                    await MainThread.InvokeOnMainThreadAsync(async () =>
+                    {
+                        await LoadEntriesFromSupabaseAsync();
+                    });
+                });
+
+            await channel.Subscribe();
+            _entriesChannel = channel;
+        }
+        catch
+        {
+            // Evitar interrumpir la vista si el socket tarda en conectar
+        }
+    }
+
+    private void UnsubscribeFromEntriesRealtime()
+    {
+        try
+        {
+            if (_entriesChannel is not null)
+            {
+                _entriesChannel.Unsubscribe();
+                _entriesChannel = null;
+            }
+        }
+        catch
+        {
+            _entriesChannel = null;
+        }
     }
 
     private async void OnLogoutClicked(object sender, EventArgs e)
@@ -43,6 +101,8 @@ public partial class DoctorsPage : ContentPage
 
         if (!confirm)
             return;
+
+        UnsubscribeFromEntriesRealtime();
 
         _currentDoctor = null;
         _allAppointments.Clear();

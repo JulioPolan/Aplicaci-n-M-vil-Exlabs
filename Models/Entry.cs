@@ -44,4 +44,10 @@ public sealed class Entry : BaseModel
 
     [Column("study_id")]
     public Guid? StudyId { get; set; }
+
+    [Column("doctor_id")]
+    public string? DoctorId { get; set; }
+
+    [Column("doctor_name")]
+    public string? DoctorName { get; set; }
 }

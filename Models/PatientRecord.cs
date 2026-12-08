@@ -1,7 +1,5 @@
 ﻿using Supabase.Postgrest.Attributes;
 using Supabase.Postgrest.Models;
-using Supabase.Postgrest.Attributes;
-using Supabase.Postgrest.Models;
 
 namespace Ex_labs.Models;
 
@@ -28,4 +26,13 @@ public class PatientRecord : BaseModel
 
     [Column("password_hash")]
     public string? PasswordHash { get; set; }
+
+    [Column("assigned_doctor_id")]
+    public Guid? AssignedDoctorId { get; set; }
+
+    [Column("birth_date")]
+    public DateTime? BirthDate { get; set; }
+
+    [Column("gender")]
+    public string? Gender { get; set; }
 }
