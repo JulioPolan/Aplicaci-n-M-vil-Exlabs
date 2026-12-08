@@ -1,0 +1,135 @@
+﻿using System.Collections.ObjectModel;
+
+namespace Ex_labs.Views;
+
+public partial class DoctorsPage : ContentPage
+{
+    private readonly ObservableCollection<DoctorItem> _allDoctors = new();
+
+    public ObservableCollection<DoctorItem> FilteredDoctors { get; } = new();
+
+    public int DoctorCount => FilteredDoctors.Count;
+
+    public string SearchText { get; set; } = string.Empty;
+
+    public DoctorsPage()
+    {
+        InitializeComponent();
+        LoadDoctors();
+        BindingContext = this;
+    }
+
+    private void LoadDoctors()
+    {
+        _allDoctors.Add(new DoctorItem(
+            "Dra. Laura Méndez",
+            "Medicina interna",
+            "Clínica Ex-labs · Consultorio 204",
+            "Disponible hoy · 09:00 - 14:00"));
+        _allDoctors.Add(new DoctorItem(
+            "Dr. Carlos Ramírez",
+            "Cardiología",
+            "Clínica Ex-labs · Consultorio 108",
+            "Disponible mañana · 08:00 - 13:00"));
+        _allDoctors.Add(new DoctorItem(
+            "Dra. Sofía Torres",
+            "Pediatría",
+            "Clínica Ex-labs · Consultorio 305",
+            "Disponible hoy · 10:00 - 16:00"));
+        _allDoctors.Add(new DoctorItem(
+            "Dr. Miguel Herrera",
+            "Dermatología",
+            "Clínica Ex-labs · Consultorio 112",
+            "Disponible viernes · 09:00 - 15:00"));
+        _allDoctors.Add(new DoctorItem(
+            "Dra. Valentina Cruz",
+            "Ginecología",
+            "Clínica Ex-labs · Consultorio 221",
+            "Disponible hoy · 11:00 - 17:00"));
+
+        FilterDoctors();
+    }
+
+    private void OnSearchTextChanged(object sender, TextChangedEventArgs e)
+    {
+        SearchText = e.NewTextValue ?? string.Empty;
+        FilterDoctors();
+    }
+
+    private async void OnFilterClicked(object sender, EventArgs e)
+    {
+        string? selectedSpecialty = await DisplayActionSheet(
+            "Filtrar por especialidad",
+            "Cancelar",
+            null,
+            "Todas",
+            "Medicina interna",
+            "Cardiología",
+            "Pediatría",
+            "Dermatología",
+            "Ginecología");
+
+        if (selectedSpecialty is null or "Cancelar")
+        {
+            return;
+        }
+
+        FilterDoctors(selectedSpecialty == "Todas" ? null : selectedSpecialty);
+    }
+
+    private async void OnDoctorSelected(object sender, EventArgs e)
+    {
+        if (sender is not Button button || button.CommandParameter is not DoctorItem doctor)
+        {
+            return;
+        }
+
+        await DisplayAlert(
+            doctor.Name,
+            $"{doctor.Specialty}\n{doctor.Availability}\n\nLa agenda de citas estará disponible próximamente.",
+            "Entendido");
+    }
+
+    private void FilterDoctors(string? specialty = null)
+    {
+        string search = SearchText.Trim();
+
+        IEnumerable<DoctorItem> results = _allDoctors.Where(doctor =>
+            (string.IsNullOrWhiteSpace(search)
+             || doctor.Name.Contains(search, StringComparison.OrdinalIgnoreCase)
+             || doctor.Specialty.Contains(search, StringComparison.OrdinalIgnoreCase))
+            && (specialty is null || doctor.Specialty.Equals(specialty, StringComparison.OrdinalIgnoreCase)));
+
+        FilteredDoctors.Clear();
+        foreach (DoctorItem doctor in results)
+        {
+            FilteredDoctors.Add(doctor);
+        }
+
+        OnPropertyChanged(nameof(DoctorCount));
+    }
+}
+
+public sealed class DoctorItem
+{
+    public string Name { get; }
+    public string Specialty { get; }
+    public string Location { get; }
+    public string Availability { get; }
+    public string Initials { get; }
+
+    public DoctorItem(string name, string specialty, string location, string availability)
+    {
+        Name = name;
+        Specialty = specialty;
+        Location = location;
+        Availability = availability;
+        Initials = string.Concat(name
+            .Replace("Dra. ", string.Empty, StringComparison.OrdinalIgnoreCase)
+            .Replace("Dr. ", string.Empty, StringComparison.OrdinalIgnoreCase)
+            .Split(' ', StringSplitOptions.RemoveEmptyEntries)
+            .Take(2)
+            .Select(word => word[0]))
+            .ToUpperInvariant();
+    }
+}

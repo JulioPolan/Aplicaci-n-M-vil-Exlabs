@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ex_labs.Views.PatientAppointmentModal"
+             Title="Nueva Cita"
+             BackgroundColor="#FFFFFF"
+             Shell.NavBarIsVisible="False"
+             NavigationPage.HasNavigationBar="False">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <Grid Grid.Row="0" Padding="18,14" ColumnDefinitions="*">
+            <Grid.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                    <GradientStop Color="#0098C9" Offset="0.0" />
+                    <GradientStop Color="#24C6F0" Offset="1.0" />
+                </LinearGradientBrush>
+            </Grid.Background>
+
+            <Label Text="Nueva Cita"
+                   TextColor="#FFFFFF"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   VerticalOptions="Center" />
+        </Grid>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="18,18,18,28" Spacing="16">
+
+                <!-- Paciente fijo (quien inició sesión en el sistema móvil) -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Paciente"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Border Stroke="#C4C9D0"
+                            StrokeThickness="1"
+                            BackgroundColor="#F3F4F6"
+                            Padding="14,0"
+                            HeightRequest="44"
+                            StrokeShape="RoundRectangle 22">
+                        <Label x:Name="PatientNameLabel"
+                               Text="{Binding FixedPatientName}"
+                               TextColor="#4B5563"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Médico asignado fijo (obtenido desde la base de datos) -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Médico asignado"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Border Stroke="#C4C9D0"
+                            StrokeThickness="1"
+                            BackgroundColor="#F3F4F6"
+                            Padding="14,0"
+                            HeightRequest="44"
+                            StrokeShape="RoundRectangle 22">
+                        <Label x:Name="AssignedDoctorLabel"
+                               Text="{Binding AssignedDoctorName}"
+                               TextColor="#4B5563"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Edad del paciente -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Edad"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Border Stroke="#8C8C8C"
+                            StrokeThickness="1"
+                            BackgroundColor="#FFFFFF"
+                            Padding="14,0"
+                            HeightRequest="44"
+                            StrokeShape="RoundRectangle 22">
+                        <Entry x:Name="PatientAgeEntry"
+                               Placeholder="Ej. 25"
+                               PlaceholderColor="#6B7280"
+                               TextColor="#374151"
+                               FontSize="14"
+                               Keyboard="Numeric"
+                               BackgroundColor="Transparent"
+                               VerticalOptions="Center" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Tipo de cita (estudios activos desde Supabase) -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Tipo de cita"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Border Stroke="#8C8C8C"
+                            StrokeThickness="1"
+                            BackgroundColor="#FFFFFF"
+                            Padding="14,0"
+                            HeightRequest="44"
+                            StrokeShape="RoundRectangle 22">
+                        <Picker x:Name="StudyPicker"
+                                Title="--- Seleccionar ---"
+                                TitleColor="#6B7280"
+                                TextColor="#374151"
+                                FontSize="14"
+                                ItemDisplayBinding="{Binding Name}"
+                                BackgroundColor="Transparent"
+                                VerticalOptions="Center" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Fecha -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Fecha"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Border Stroke="#8C8C8C"
+                            StrokeThickness="1"
+                            BackgroundColor="#FFFFFF"
+                            Padding="14,0"
+                            HeightRequest="44"
+                            StrokeShape="RoundRectangle 22">
+                        <DatePicker x:Name="AppointmentDatePicker"
+                                    Format="dd/MM/yyyy"
+                                    DateSelected="OnDateSelected"
+                                    TextColor="#374151"
+                                    FontSize="14"
+                                    BackgroundColor="Transparent"
+                                    VerticalOptions="Center" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Horario disponible (bloques de 15 minutos) -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Horario disponible"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#1F2937" />
+                    <Border Stroke="#8C8C8C"
+                            StrokeThickness="1"
+                            BackgroundColor="#FFFFFF"
+                            Padding="14,0"
+                            HeightRequest="44"
+                            StrokeShape="RoundRectangle 22">
+                        <Picker x:Name="TimeSlotPicker"
+                                Title="--- Seleccionar ---"
+                                TitleColor="#6B7280"
+                                TextColor="#374151"
+                                FontSize="14"
+                                ItemDisplayBinding="{Binding Label}"
+                                BackgroundColor="Transparent"
+                                VerticalOptions="Center" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <Label x:Name="ValidationErrorLabel"
+                       IsVisible="False"
+                       TextColor="#DC2626"
+                       FontSize="13"
+                       FontAttributes="Bold" />
+
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="12" Margin="0,12,0,0">
+                    <Button Grid.Column="0"
+                            Text="Cancelar"
+                            Clicked="OnCancelClicked"
+                            BackgroundColor="#E5E7EB"
+                            TextColor="#374151"
+                            HeightRequest="44"
+                            CornerRadius="12"
+                            FontSize="15"
+                            FontAttributes="Bold" />
+
+                    <Button Grid.Column="1"
+                            x:Name="SaveButton"
+                            Text="Agendar"
+                            Clicked="OnSaveClicked"
+                            BackgroundColor="#008FB8"
+                            TextColor="#FFFFFF"
+                            HeightRequest="44"
+                            CornerRadius="12"
+                            FontSize="15"
+                            FontAttributes="Bold" />
+                </Grid>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>
