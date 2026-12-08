@@ -1,17 +1,17 @@
 {
   "Task": "FastDeploy",
   "Properties": {
-    "target.prop.ro.product.build.version.sdk": "35",
-    "target.prop.ro.product.cpu.abilist": "arm64-v8a;armeabi-v7a;armeabi",
-    "target.prop.ro.product.manufacturer": "samsung",
-    "target.prop.ro.product.model": "SM-A146U",
+    "target.prop.ro.product.build.version.sdk": "36",
+    "target.prop.ro.product.cpu.abilist": "arm64-v8a",
+    "target.prop.ro.product.manufacturer": "Xiaomi",
+    "target.prop.ro.product.model": "25080RABDG",
     "target.prop.ro.product.cpu.abi": "arm64-v8a",
     "deploy.error.code": "",
     "deploy.tool": "xamarin.sync",
     "deploy.result": "Success",
     "deploy.supports.fastdev": "True",
     "deploy.systemapp": "False",
-    "deploy.duration.ms": "38430",
+    "deploy.duration.ms": "4959",
     "pii.deploy.error": "",
     "pii.deploy.file": ""
   }
