@@ -58,10 +58,8 @@ Asegúrate de tener un Emulador Android iniciado (API 21 o superior) o un dispos
 
 2. Selecciona el emulador o dispositivo físico Android en la barra superior y presiona F5.
 
-3. forma de ejecutar la api desde la aplicación "xkeysib-11c83ba5e3e6d1459bfc4beca  530cb81afaad8e3f44e47225703e34a2ebc6eca-Sk7uKwMPGREKV1gs"
 
 ### Desde la Terminal (.NET CLI):
   ```bash
   dotnet build Exlabs.csproj -t:Run -f net10.0-android
   ```
-

@@ -7,7 +7,7 @@ namespace Ex_labs.Services;
 public sealed class BrevoEmailService
 {
     private const string BrevoEndpoint = "https://api.brevo.com/v3/smtp/email";
-    private const string DefaultApiKey = "Api_Key_Brevo";
+    private const string DefaultApiKey = "";
     private const string DefaultSenderEmail = "polancojulio473@gmail.com";
     private const string DefaultSenderName = "EX-Labs";
 
